@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>GTG Perfumes</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+	<link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+	<header class="header">
+		<div class="header__container">
+
+			<!-- Logo -->
+			<a href="index.html" class="header__logo">
+				GTG
+			</a>
+
+			<!-- Navigation -->
+			<nav class="header__nav">
+				<ul class="header__nav-list">
+					<li class="header__nav-item">
+						<a href="index.html" class="header__nav-link">
+							<span class="header__nav-text header__nav-text--primary">Home</span>
+							<span class="header__nav-text header__nav-text--secondary">Home</span>
+						</a>
+					</li>
+					<li class="header__nav-item header__nav-item--dropdown">
+						<a href="#" class="header__nav-link">
+							<span>Shop</span>
+							<svg class="header__nav-icon" width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path fill-rule="evenodd" clip-rule="evenodd" d="M12.5402 15.8396C12.318 16.0618 11.9579 16.0618 11.7357 15.8396L5.93614 10.04C5.71399 9.81787 5.71399 9.45775 5.93614 9.23559L6.2043 8.9674C6.42645 8.74524 6.78663 8.74524 7.00878 8.9674L12.138 14.0966L17.2672 8.9674C17.4893 8.74524 17.8494 8.74524 18.0716 8.9674L18.3398 9.23559C18.5619 9.45775 18.5619 9.81787 18.3398 10.04L12.5402 15.8396Z" fill="#032E15" />
+							</svg>
+						</a>
+					</li>
+					<li class="header__nav-item">
+						<a href="#" class="header__nav-link">
+							<span class="header__nav-text header__nav-text--primary">Fragrances</span>
+							<span class="header__nav-text header__nav-text--secondary">Fragrances</span>
+						</a>
+					</li>
+					<li class="header__nav-item">
+						<a href="#" class="header__nav-link">
+							<span class="header__nav-text header__nav-text--primary">About Us</span>
+							<span class="header__nav-text header__nav-text--secondary">About Us</span>
+						</a>
+					</li>
+					<li class="header__nav-item">
+						<a href="#" class="header__nav-link">
+							<span class="header__nav-text header__nav-text--primary">Blog</span>
+							<span class="header__nav-text header__nav-text--secondary">Blog</span>
+						</a>
+					</li>
+					<li class="header__nav-item">
+						<a href="#" class="header__nav-link">
+							<span class="header__nav-text header__nav-text--primary">Contact</span>
+							<span class="header__nav-text header__nav-text--secondary">Contact</span>
+						</a>
+					</li>
+				</ul>
+			</nav>
+
+			<!-- Actions -->
+			<div class="header__actions">
+				<button class="header__action header__action--search" aria-label="Search">
+					<svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M31.893 29.6568L26.7581 24.5219C28.3144 22.4846 29.1679 20.0136 29.1682 17.406C29.1682 14.2637 27.9444 11.3093 25.7221 9.08736C23.5001 6.86544 20.5461 5.6416 17.4034 5.6416C14.2611 5.6416 11.3066 6.86544 9.08469 9.08736C4.49781 13.6746 4.49781 21.1382 9.08469 25.7247C11.3066 27.947 14.2611 29.1709 17.4034 29.1709C20.0109 29.1705 22.4819 28.317 24.5192 26.7608L29.6541 31.8957C29.963 32.205 30.3685 32.3596 30.7736 32.3596C31.1787 32.3596 31.5842 32.205 31.893 31.8957C32.5115 31.2776 32.5115 30.2749 31.893 29.6568ZM11.3236 23.4858C7.97141 20.1336 7.97179 14.6789 11.3236 11.3263C12.9475 9.70276 15.1068 8.80827 17.4034 8.80827C19.7003 8.80827 21.8592 9.70276 23.4831 11.3263C25.107 12.9502 26.0015 15.1095 26.0015 17.406C26.0015 19.703 25.107 21.8619 23.4831 23.4858C21.8592 25.1097 19.7003 26.0042 17.4034 26.0042C15.1068 26.0042 12.9475 25.1097 11.3236 23.4858Z" fill="#032E15" />
+					</svg>
+				</button>
+				<button class="header__action header__action--primary">
+					Shop Now
+				</button>
+			</div>
+
+			<!-- Mobile Toggle -->
+			<div class="header__mobile-toggle">
+				<svg width="20" height="20" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+					<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+				</svg>
+			</div>
+
+			<!-- Mobile Menu -->
+			<div class="mobile-menu" id="mobileMenu">
+				<div class="mobile-menu__header">
+					<span class="mobile-menu__logo">GTG</span>
+					<button class="mobile-menu__close" aria-label="Close menu">&times;</button>
+				</div>
+
+				<nav class="mobile-menu__nav">
+					<ul class="mobile-menu__list">
+						<li><a href="index.html" class="mobile-menu__link">Home</a></li>
+						<li><a href="#" class="mobile-menu__link">Shop</a></li>
+						<li><a href="#" class="mobile-menu__link">Fragrances</a></li>
+						<li><a href="#" class="mobile-menu__link">About Us</a></li>
+						<li><a href="#" class="mobile-menu__link">Blog</a></li>
+						<li><a href="#" class="mobile-menu__link">Contact</a></li>
+					</ul>
+				</nav>
+
+				<div class="mobile-menu__actions">
+					<button class="header__action header__action--primary button__action--primary">Shop Now</button>
+				</div>
+			</div>
+
+
+
+		</div>
+	</header>
+
+	<main>
+		<!-- Landing Section Start -->
+		<section class="hero">
+			<div class="hero__background">
+				<img src="./assets/images/hero-bg.webp" alt="Hero Background" class="hero__background-image">
+			</div>
+			<div class="hero__container">
+				<div class="hero__badge">
+					<div class="hero__badge-overlay"></div>
+					<div class="hero__badge-container">
+						<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path opacity="0.2" d="M16.5 9C16.5 9.89002 16.2361 10.76 15.7416 11.5001C15.2471 12.2401 14.5443 12.8169 13.7221 13.1575C12.8998 13.4981 11.995 13.5872 11.1221 13.4135C10.2492 13.2399 9.44736 12.8113 8.81802 12.182C8.18869 11.5526 7.7601 10.7508 7.58647 9.87791C7.41283 9.00499 7.50195 8.10019 7.84254 7.27792C8.18314 6.45566 8.75991 5.75285 9.49994 5.25839C10.24 4.76392 11.11 4.5 12 4.5C13.1935 4.5 14.3381 4.97411 15.182 5.81802C16.0259 6.66193 16.5 7.80653 16.5 9Z" fill="white" fill-opacity="0.8" />
+							<path d="M20.25 9.00002C20.2508 7.60971 19.9003 6.24173 19.2309 5.02316C18.5616 3.80459 17.5951 2.77495 16.4213 2.02986C15.2475 1.28478 13.9044 0.848421 12.5168 0.761324C11.1293 0.674226 9.74217 0.939212 8.48441 1.53167C7.22665 2.12413 6.13901 3.02484 5.32253 4.15014C4.50604 5.27545 3.98718 6.58885 3.81415 7.96835C3.64111 9.34785 3.81951 10.7487 4.33278 12.0408C4.84605 13.3329 5.67753 14.4743 6.75 15.3591V22.5C6.74991 22.6279 6.78253 22.7537 6.84477 22.8655C6.907 22.9772 6.99678 23.0712 7.10558 23.1385C7.21437 23.2057 7.33856 23.2441 7.46634 23.2498C7.59412 23.2555 7.72124 23.2285 7.83563 23.1713L12 21.0938L16.1653 23.176C16.2697 23.2259 16.3842 23.2513 16.5 23.25C16.6989 23.25 16.8897 23.171 17.0303 23.0303C17.171 22.8897 17.25 22.6989 17.25 22.5V15.3591C18.1884 14.5862 18.944 13.6152 19.4627 12.5158C19.9814 11.4163 20.2503 10.2157 20.25 9.00002ZM5.25 9.00002C5.25 7.66499 5.64588 6.35995 6.38758 5.24992C7.12928 4.13989 8.18349 3.27472 9.41689 2.76383C10.6503 2.25294 12.0075 2.11927 13.3169 2.37972C14.6262 2.64017 15.829 3.28304 16.773 4.22705C17.717 5.17105 18.3599 6.37378 18.6203 7.68316C18.8808 8.99253 18.7471 10.3497 18.2362 11.5831C17.7253 12.8165 16.8601 13.8707 15.7501 14.6124C14.6401 15.3541 13.335 15.75 12 15.75C10.2104 15.748 8.49466 15.0362 7.22922 13.7708C5.96378 12.5054 5.25199 10.7896 5.25 9.00002ZM15.75 21.2869L12.3347 19.5797C12.2305 19.5276 12.1156 19.5004 11.9991 19.5004C11.8825 19.5004 11.7676 19.5276 11.6634 19.5797L8.25 21.2869V16.3472C9.41097 16.9406 10.6962 17.25 12 17.25C13.3038 17.25 14.589 16.9406 15.75 16.3472V21.2869ZM12 14.25C13.0384 14.25 14.0534 13.9421 14.9167 13.3652C15.7801 12.7884 16.453 11.9684 16.8504 11.0091C17.2477 10.0498 17.3517 8.99419 17.1491 7.97579C16.9466 6.95739 16.4465 6.02193 15.7123 5.28771C14.9781 4.55348 14.0426 4.05347 13.0242 3.85089C12.0058 3.64832 10.9502 3.75229 9.99091 4.14965C9.0316 4.54701 8.21166 5.21991 7.63479 6.08327C7.05791 6.94663 6.75 7.96166 6.75 9.00002C6.75149 10.3919 7.30509 11.7264 8.28934 12.7107C9.27358 13.6949 10.6081 14.2485 12 14.25ZM12 5.25002C12.7417 5.25002 13.4667 5.46995 14.0834 5.88201C14.7001 6.29406 15.1807 6.87973 15.4646 7.56495C15.7484 8.25018 15.8226 9.00418 15.6779 9.7316C15.5333 10.459 15.1761 11.1272 14.6517 11.6517C14.1272 12.1761 13.459 12.5333 12.7316 12.678C12.0042 12.8227 11.2502 12.7484 10.5649 12.4646C9.87972 12.1807 9.29405 11.7001 8.88199 11.0834C8.46994 10.4667 8.25 9.7417 8.25 9.00002C8.25 8.00545 8.64509 7.05163 9.34835 6.34837C10.0516 5.6451 11.0054 5.25002 12 5.25002Z" fill="white" fill-opacity="0.8" />
+						</svg>
+						<span class="hero__badge-text">Awarded the best perfume in the world</span>
+					</div>
+				</div>
+
+				<h1 class="hero__title">Live your best life.</h1>
+
+				<div class="hero__stats">
+					<div class="hero__stat">
+						<span class="hero__stat-value">10x</span>
+						<span class="hero__stat-label">power</span>
+					</div>
+					<div class="hero__stat">
+						<span class="hero__stat-value">9</span>
+						<span class="hero__stat-label">ingredients</span>
+					</div>
+					<div class="hero__stat">
+						<span class="hero__stat-value">20K+</span>
+						<span class="hero__stat-label">happy customers</span>
+					</div>
+				</div>
+
+				<button class="button__action--primary">
+					Shop Now
+				</button>
+			</div>
+		</section>
+		<!-- Landing Section End -->
+
+		<!-- Product Details Section Start -->
+		<section class="product-details">
+			<div class="product-details__container">
+				<div class="product-details__image-container">
+					<div class="product-details__product-image">
+						<div class="swiper image-gallery">
+							<div class="swiper-wrapper">
+								<div class="swiper-slide">
+									<img src="./assets/images/product.webp" loading="lazy" alt="Product Image" />
+								</div>
+								<div class="swiper-slide">
+									<img src="./assets/images/gallery-image-1.webp" loading="lazy" alt="Gallery Image 1" />
+								</div>
+								<div class="swiper-slide">
+									<img src="./assets/images/gallery-image-2.webp" loading="lazy" alt="Gallery Image 2" />
+								</div>
+								<div class="swiper-slide">
+									<img src="./assets/images/gallery-image-3.webp" loading="lazy" alt="Gallery Image 3" />
+								</div>
+								<div class="swiper-slide">
+									<img src="./assets/images/gallery-image-4.webp" loading="lazy" alt="Gallery Image 4" />
+								</div>
+							</div>
+
+							<!-- Navigation -->
+							<div class="image-swiper-navigation">
+								<div class="button-prev">
+									<svg width="39" height="39" viewBox="0 0 39 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<rect x="0.405232" y="0.405232" width="38.0919" height="38.0919" rx="19.0459" stroke="#032E15" stroke-width="0.810465" />
+										<path d="M25.9362 18.641H16.0728L20.6033 14.1105L19.4525 12.9678L12.9688 19.4515L19.4525 25.9352L20.5952 24.7925L16.0728 20.262H25.9362V18.641Z" fill="#032E15" />
+									</svg>
+								</div>
+								<div class="gallery-pagination"></div>
+								<div class="button-next">
+									<svg width="39" height="39" viewBox="0 0 39 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<rect x="-0.405232" y="0.405232" width="38.0919" height="38.0919" rx="19.0459" transform="matrix(-1 0 0 1 38.0919 0)" stroke="#032E15" stroke-width="0.810465" />
+										<path d="M12.9701 18.641H22.8334L18.3029 14.1105L19.4538 12.9678L25.9375 19.4515L19.4538 25.9352L18.311 24.7925L22.8334 20.262H12.9701V18.641Z" fill="#032E15" />
+									</svg>
+
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- <div class="product-details__gallery"> -->
+					<div class="product-details__gallery-swiper">
+						<div thumbsSlider="" class="swiper image-gallery-thumb">
+							<div class="swiper-wrapper">
+								<div class="swiper-slide product-details__gallery-image">
+									<img src="./assets/images/product.webp" loading="lazy" alt="Thumb Product" />
+								</div>
+								<div class="swiper-slide product-details__gallery-image">
+									<img src="./assets/images/gallery-image-1.webp" loading="lazy" alt="Thumb 1" />
+								</div>
+								<div class="swiper-slide product-details__gallery-image">
+									<img src="./assets/images/gallery-image-2.webp" loading="lazy" alt="Thumb 2" />
+								</div>
+								<div class="swiper-slide product-details__gallery-image">
+									<img src="./assets/images/gallery-image-3.webp" loading="lazy" alt="Thumb 3" />
+								</div>
+								<div class="swiper-slide product-details__gallery-image">
+									<img src="./assets/images/gallery-image-4.webp" loading="lazy" alt="Thumb 4" />
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="product-details__info">
+					<h2 class="product-details__title">GTG Perfumes</h2>
+					<div class="product-details__rating">
+						<svg class="product-details__rating-stars" width="84" height="14" viewBox="0 0 84 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path d="M6.55308 0.00292969L8.02434 4.531H12.7854L8.93363 7.3295L10.4049 11.8576L6.55308 9.05906L2.70128 11.8576L4.17253 7.3295L0.320731 4.531H5.08182L6.55308 0.00292969Z" fill="#00C950" />
+							<path d="M24.0296 0.00292969L25.5009 4.531H30.262L26.4102 7.3295L27.8814 11.8576L24.0296 9.05906L20.1778 11.8576L21.6491 7.3295L17.7973 4.531H22.5584L24.0296 0.00292969Z" fill="#00C950" />
+							<path d="M41.5023 0.00292969L42.9736 4.531H47.7346L43.8828 7.3295L45.3541 11.8576L41.5023 9.05906L37.6505 11.8576L39.1218 7.3295L35.2699 4.531H40.031L41.5023 0.00292969Z" fill="#00C950" />
+							<path d="M58.9789 0.00292969L60.4501 4.531H65.2112L61.3594 7.3295L62.8307 11.8576L58.9789 9.05906L55.1271 11.8576L56.5983 7.3295L52.7465 4.531H57.5076L58.9789 0.00292969Z" fill="#00C950" />
+							<path d="M76.7367 0L78.2079 4.52807H82.969L79.1172 7.32657L80.5885 11.8546L76.7367 9.05614L72.8849 11.8546L74.3561 7.32657L70.5043 4.52807H75.2654L76.7367 0Z" fill="#00C950" />
+							<mask id="mask0_629_4473" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="70" y="0" width="13" height="12">
+								<path d="M76.7367 0L78.2079 4.52807H82.969L79.1172 7.32657L80.5885 11.8546L76.7367 9.05614L72.8849 11.8546L74.3561 7.32657L70.5043 4.52807H75.2654L76.7367 0Z" fill="#DEA453" />
+							</mask>
+							<g mask="url(#mask0_629_4473)">
+								<rect x="79.1836" width="3.9" height="12" fill="#E1E1E1" />
+							</g>
+						</svg>
+						<p class="product-details__rating-text">
+							4.7 (999+ reviews)
+						</p>
+					</div>
+					<p class="product-details__description">Experience the timeless allure backed by modern artistry, captured in every bottle of our fragrance. Crafted for those who seek to elevate their essence with purpose and sophistication.</p>
+
+					<div class="product-details__subscription">
+						<!-- Single Subscription -->
+						<div class="product-details__subscription-item">
+
+							<div class="product-details__badge product-details__badge--popular">
+								Most Popular
+							</div>
+
+							<div class="product-details__subscription-container">
+								<label for="subscription-single" class="product-details__subscription-label">
+									<input type="radio" id="subscription-single" name="subscription" class="product-details__subscription-radio" checked>
+
+									<div class="product-details__subscription-info">
+										<span class="product-details__subscription-title">
+											Single Subscription
+										</span>
+
+										<span class="product-details__subscription-price">
+											$99.99
+											<span class="product-details__subscription-price--original">$146</span>
+										</span>
+
+									</div>
+								</label>
+
+								<div class="product-details__subscription-content">
+									<div class="product-details__subscription-content-container">
+										<div class="product-details__subscription-content-inner">
+											<div class="product-details__fragrance-selector">
+												<p class="product-details__fragrance-selector-title">Choose a Fragrance</p>
+
+												<div class="product-details__fragrance">
+													<label for="fragrance-original" class="product-details__fragrance-label product-details__fragrance--best">
+														<div class="product-details__fragrance-info">
+															<input type="radio" id="fragrance-original" name="single-fragrance" class="product-details__fragrance-radio" checked>
+
+															<span class="product-details__fragrance-name">
+																Original
+															</span>
+														</div>
+
+														<div class="product-details__fragrance-image">
+															<img src="./assets/images/original.webp" loading="lazy" alt="Original Fragrance">
+														</div>
+													</label>
+													<label for="fragrance-lily" class="product-details__fragrance-label">
+														<div class="product-details__fragrance-info">
+															<input type="radio" id="fragrance-lily" name="single-fragrance" class="product-details__fragrance-radio">
+
+															<span class="product-details__fragrance-name">
+																Lily
+															</span>
+														</div>
+
+														<div class="product-details__fragrance-image">
+															<img src="./assets/images/lily.webp" loading="lazy" alt="Original Fragrance">
+														</div>
+													</label>
+													<label for="fragrance-rose" class="product-details__fragrance-label">
+														<div class="product-details__fragrance-info">
+															<input type="radio" id="fragrance-rose" name="single-fragrance" class="product-details__fragrance-radio">
+
+															<span class="product-details__fragrance-name">
+																Rose
+															</span>
+														</div>
+
+														<div class="product-details__fragrance-image">
+															<img src="./assets/images/rose.webp" loading="lazy" alt="Original Fragrance">
+														</div>
+													</label>
+												</div>
+
+											</div>
+
+											<div class="product-details__whats-included">
+												<p class="product-details__fragrance-selector-title">What’s Included:</p>
+
+												<div class="product-details__included-options">
+													<div class="product-details__included-card product-details__included-card-left">
+														<p class="product-details__included-title">
+															Every 30 Days
+														</p>
+
+														<div class="product-details__included-image">
+															<img src="./assets/images/original.webp" loading="lazy" alt="Subscription bottle">
+														</div>
+													</div>
+
+													<div class="product-details__included-card product-details__included-card-right">
+														<p class="product-details__included-title">
+															One Time <span class="product-details__included-free">(Free)</span>
+														</p>
+
+														<div class="product-details__included-images">
+															<img src="./assets/images/original.webp" loading="lazy" alt="Original bottle">
+															<img src="./assets/images/lily.webp" loading="lazy" alt="Lily bottle">
+															<img src="./assets/images/rose.webp" loading="lazy" alt="Rose bottle">
+														</div>
+													</div>
+
+												</div>
+											</div>
+
+											<div class="product-details__benefits">
+												<ul class="product-details__benefits-list">
+													<li class="product-details__benefit-item">
+														<span class="product-details__benefit-icon">
+															<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+																<path opacity="0.2" d="M12.6875 7C12.6875 7.68414 11.713 8.20039 11.4472 8.84242C11.1913 9.46148 11.5248 10.5186 11.0217 11.0217C10.5186 11.5248 9.46148 11.1913 8.84242 11.4472C8.20312 11.713 7.68359 12.6875 7 12.6875C6.31641 12.6875 5.79688 11.713 5.15758 11.4472C4.53852 11.1913 3.48141 11.5248 2.97828 11.0217C2.47516 10.5186 2.80875 9.46148 2.55281 8.84242C2.28703 8.20312 1.3125 7.68359 1.3125 7C1.3125 6.31641 2.28703 5.79688 2.55281 5.15758C2.80875 4.53906 2.47516 3.48141 2.97828 2.97828C3.48141 2.47516 4.53906 2.80875 5.15758 2.55281C5.79961 2.28703 6.31641 1.3125 7 1.3125C7.68359 1.3125 8.20312 2.28703 8.84242 2.55281C9.46148 2.80875 10.5186 2.47516 11.0217 2.97828C11.5248 3.48141 11.1913 4.53852 11.4472 5.15758C11.713 5.79961 12.6875 6.31641 12.6875 7Z" fill="url(#paint0_linear_17025_273)" fill-opacity="0.6" />
+																<path d="M12.3517 5.62297C12.1455 5.4075 11.9323 5.18547 11.8519 4.99023C11.7775 4.81141 11.7731 4.515 11.7688 4.22789C11.7605 3.69414 11.7518 3.0893 11.3313 2.66875C10.9107 2.2482 10.3059 2.23945 9.77211 2.23125C9.485 2.22687 9.18859 2.2225 9.00977 2.14812C8.81508 2.06773 8.5925 1.85445 8.37703 1.64828C7.99969 1.2857 7.57094 0.875 7 0.875C6.42906 0.875 6.00086 1.2857 5.62297 1.64828C5.4075 1.85445 5.18547 2.06773 4.99023 2.14812C4.8125 2.2225 4.515 2.22687 4.22789 2.23125C3.69414 2.23945 3.0893 2.2482 2.66875 2.66875C2.2482 3.0893 2.24219 3.69414 2.23125 4.22789C2.22687 4.515 2.2225 4.81141 2.14812 4.99023C2.06773 5.18492 1.85445 5.4075 1.64828 5.62297C1.2857 6.00031 0.875 6.42906 0.875 7C0.875 7.57094 1.2857 7.99914 1.64828 8.37703C1.85445 8.5925 2.06773 8.81453 2.14812 9.00977C2.2225 9.18859 2.22687 9.485 2.23125 9.77211C2.23945 10.3059 2.2482 10.9107 2.66875 11.3313C3.0893 11.7518 3.69414 11.7605 4.22789 11.7688C4.515 11.7731 4.81141 11.7775 4.99023 11.8519C5.18492 11.9323 5.4075 12.1455 5.62297 12.3517C6.00031 12.7143 6.42906 13.125 7 13.125C7.57094 13.125 7.99914 12.7143 8.37703 12.3517C8.5925 12.1455 8.81453 11.9323 9.00977 11.8519C9.18859 11.7775 9.485 11.7731 9.77211 11.7688C10.3059 11.7605 10.9107 11.7518 11.3313 11.3313C11.7518 10.9107 11.7605 10.3059 11.7688 9.77211C11.7731 9.485 11.7775 9.18859 11.8519 9.00977C11.9323 8.81508 12.1455 8.5925 12.3517 8.37703C12.7143 7.99969 13.125 7.57094 13.125 7C13.125 6.42906 12.7143 6.00086 12.3517 5.62297ZM11.7201 7.77164C11.4581 8.04508 11.1869 8.32781 11.043 8.67508C10.9052 9.00867 10.8992 9.38984 10.8938 9.75898C10.8883 10.1418 10.8823 10.5427 10.7122 10.7122C10.5421 10.8817 10.144 10.8883 9.75898 10.8938C9.38984 10.8992 9.00867 10.9052 8.67508 11.043C8.32781 11.1869 8.04508 11.4581 7.77164 11.7201C7.4982 11.982 7.21875 12.25 7 12.25C6.78125 12.25 6.49961 11.9809 6.22836 11.7201C5.95711 11.4592 5.67219 11.1869 5.32492 11.043C4.99133 10.9052 4.61016 10.8992 4.24102 10.8938C3.8582 10.8883 3.45734 10.8823 3.28781 10.7122C3.11828 10.5421 3.11172 10.144 3.10625 9.75898C3.10078 9.38984 3.09477 9.00867 2.95695 8.67508C2.81313 8.32781 2.54187 8.04508 2.27992 7.77164C2.01797 7.4982 1.75 7.21875 1.75 7C1.75 6.78125 2.01906 6.49961 2.27992 6.22836C2.54078 5.95711 2.81313 5.67219 2.95695 5.32492C3.09477 4.99133 3.10078 4.61016 3.10625 4.24102C3.11172 3.8582 3.11773 3.45734 3.28781 3.28781C3.45789 3.11828 3.85602 3.11172 4.24102 3.10625C4.61016 3.10078 4.99133 3.09477 5.32492 2.95695C5.67219 2.81313 5.95492 2.54187 6.22836 2.27992C6.5018 2.01797 6.78125 1.75 7 1.75C7.21875 1.75 7.50039 2.01906 7.77164 2.27992C8.04289 2.54078 8.32781 2.81313 8.67508 2.95695C9.00867 3.09477 9.38984 3.10078 9.75898 3.10625C10.1418 3.11172 10.5427 3.11773 10.7122 3.28781C10.8817 3.45789 10.8883 3.85602 10.8938 4.24102C10.8992 4.61016 10.9052 4.99133 11.043 5.32492C11.1869 5.67219 11.4581 5.95492 11.7201 6.22836C11.982 6.5018 12.25 6.78125 12.25 7C12.25 7.21875 11.9809 7.50039 11.7201 7.77164ZM9.49703 5.37797C9.53771 5.4186 9.56998 5.46685 9.592 5.51996C9.61401 5.57308 9.62534 5.63001 9.62534 5.6875C9.62534 5.74499 9.61401 5.80192 9.592 5.85504C9.56998 5.90815 9.53771 5.9564 9.49703 5.99703L6.43453 9.05953C6.3939 9.10021 6.34565 9.13248 6.29254 9.1545C6.23942 9.17651 6.18249 9.18784 6.125 9.18784C6.06751 9.18784 6.01058 9.17651 5.95746 9.1545C5.90435 9.13248 5.8561 9.10021 5.81547 9.05953L4.50297 7.74703C4.42088 7.66494 4.37476 7.5536 4.37476 7.4375C4.37476 7.3214 4.42088 7.21006 4.50297 7.12797C4.58506 7.04588 4.6964 6.99976 4.8125 6.99976C4.9286 6.99976 5.03994 7.04588 5.12203 7.12797L6.125 8.13148L8.87797 5.37797C8.9186 5.33729 8.96685 5.30502 9.01996 5.28301C9.07308 5.26099 9.13001 5.24966 9.1875 5.24966C9.24499 5.24966 9.30192 5.26099 9.35504 5.28301C9.40815 5.30502 9.4564 5.33729 9.49703 5.37797Z" fill="url(#paint1_linear_17025_273)" fill-opacity="0.6" />
+																<defs>
+																	<linearGradient id="paint0_linear_17025_273" x1="7" y1="1.3125" x2="7" y2="12.6875" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																	<linearGradient id="paint1_linear_17025_273" x1="7" y1="0.875" x2="7" y2="13.125" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																</defs>
+															</svg>
+														</span>
+														<span class="product-details__benefit-text">
+															1 Bottle Shipped Monthly
+														</span>
+													</li>
+
+													<li class="product-details__benefit-item">
+														<span class="product-details__benefit-icon">
+															<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+																<path opacity="0.2" d="M12.6875 7C12.6875 7.68414 11.713 8.20039 11.4472 8.84242C11.1913 9.46148 11.5248 10.5186 11.0217 11.0217C10.5186 11.5248 9.46148 11.1913 8.84242 11.4472C8.20312 11.713 7.68359 12.6875 7 12.6875C6.31641 12.6875 5.79688 11.713 5.15758 11.4472C4.53852 11.1913 3.48141 11.5248 2.97828 11.0217C2.47516 10.5186 2.80875 9.46148 2.55281 8.84242C2.28703 8.20312 1.3125 7.68359 1.3125 7C1.3125 6.31641 2.28703 5.79688 2.55281 5.15758C2.80875 4.53906 2.47516 3.48141 2.97828 2.97828C3.48141 2.47516 4.53906 2.80875 5.15758 2.55281C5.79961 2.28703 6.31641 1.3125 7 1.3125C7.68359 1.3125 8.20312 2.28703 8.84242 2.55281C9.46148 2.80875 10.5186 2.47516 11.0217 2.97828C11.5248 3.48141 11.1913 4.53852 11.4472 5.15758C11.713 5.79961 12.6875 6.31641 12.6875 7Z" fill="url(#paint0_linear_17025_273)" fill-opacity="0.6" />
+																<path d="M12.3517 5.62297C12.1455 5.4075 11.9323 5.18547 11.8519 4.99023C11.7775 4.81141 11.7731 4.515 11.7688 4.22789C11.7605 3.69414 11.7518 3.0893 11.3313 2.66875C10.9107 2.2482 10.3059 2.23945 9.77211 2.23125C9.485 2.22687 9.18859 2.2225 9.00977 2.14812C8.81508 2.06773 8.5925 1.85445 8.37703 1.64828C7.99969 1.2857 7.57094 0.875 7 0.875C6.42906 0.875 6.00086 1.2857 5.62297 1.64828C5.4075 1.85445 5.18547 2.06773 4.99023 2.14812C4.8125 2.2225 4.515 2.22687 4.22789 2.23125C3.69414 2.23945 3.0893 2.2482 2.66875 2.66875C2.2482 3.0893 2.24219 3.69414 2.23125 4.22789C2.22687 4.515 2.2225 4.81141 2.14812 4.99023C2.06773 5.18492 1.85445 5.4075 1.64828 5.62297C1.2857 6.00031 0.875 6.42906 0.875 7C0.875 7.57094 1.2857 7.99914 1.64828 8.37703C1.85445 8.5925 2.06773 8.81453 2.14812 9.00977C2.2225 9.18859 2.22687 9.485 2.23125 9.77211C2.23945 10.3059 2.2482 10.9107 2.66875 11.3313C3.0893 11.7518 3.69414 11.7605 4.22789 11.7688C4.515 11.7731 4.81141 11.7775 4.99023 11.8519C5.18492 11.9323 5.4075 12.1455 5.62297 12.3517C6.00031 12.7143 6.42906 13.125 7 13.125C7.57094 13.125 7.99914 12.7143 8.37703 12.3517C8.5925 12.1455 8.81453 11.9323 9.00977 11.8519C9.18859 11.7775 9.485 11.7731 9.77211 11.7688C10.3059 11.7605 10.9107 11.7518 11.3313 11.3313C11.7518 10.9107 11.7605 10.3059 11.7688 9.77211C11.7731 9.485 11.7775 9.18859 11.8519 9.00977C11.9323 8.81508 12.1455 8.5925 12.3517 8.37703C12.7143 7.99969 13.125 7.57094 13.125 7C13.125 6.42906 12.7143 6.00086 12.3517 5.62297ZM11.7201 7.77164C11.4581 8.04508 11.1869 8.32781 11.043 8.67508C10.9052 9.00867 10.8992 9.38984 10.8938 9.75898C10.8883 10.1418 10.8823 10.5427 10.7122 10.7122C10.5421 10.8817 10.144 10.8883 9.75898 10.8938C9.38984 10.8992 9.00867 10.9052 8.67508 11.043C8.32781 11.1869 8.04508 11.4581 7.77164 11.7201C7.4982 11.982 7.21875 12.25 7 12.25C6.78125 12.25 6.49961 11.9809 6.22836 11.7201C5.95711 11.4592 5.67219 11.1869 5.32492 11.043C4.99133 10.9052 4.61016 10.8992 4.24102 10.8938C3.8582 10.8883 3.45734 10.8823 3.28781 10.7122C3.11828 10.5421 3.11172 10.144 3.10625 9.75898C3.10078 9.38984 3.09477 9.00867 2.95695 8.67508C2.81313 8.32781 2.54187 8.04508 2.27992 7.77164C2.01797 7.4982 1.75 7.21875 1.75 7C1.75 6.78125 2.01906 6.49961 2.27992 6.22836C2.54078 5.95711 2.81313 5.67219 2.95695 5.32492C3.09477 4.99133 3.10078 4.61016 3.10625 4.24102C3.11172 3.8582 3.11773 3.45734 3.28781 3.28781C3.45789 3.11828 3.85602 3.11172 4.24102 3.10625C4.61016 3.10078 4.99133 3.09477 5.32492 2.95695C5.67219 2.81313 5.95492 2.54187 6.22836 2.27992C6.5018 2.01797 6.78125 1.75 7 1.75C7.21875 1.75 7.50039 2.01906 7.77164 2.27992C8.04289 2.54078 8.32781 2.81313 8.67508 2.95695C9.00867 3.09477 9.38984 3.10078 9.75898 3.10625C10.1418 3.11172 10.5427 3.11773 10.7122 3.28781C10.8817 3.45789 10.8883 3.85602 10.8938 4.24102C10.8992 4.61016 10.9052 4.99133 11.043 5.32492C11.1869 5.67219 11.4581 5.95492 11.7201 6.22836C11.982 6.5018 12.25 6.78125 12.25 7C12.25 7.21875 11.9809 7.50039 11.7201 7.77164ZM9.49703 5.37797C9.53771 5.4186 9.56998 5.46685 9.592 5.51996C9.61401 5.57308 9.62534 5.63001 9.62534 5.6875C9.62534 5.74499 9.61401 5.80192 9.592 5.85504C9.56998 5.90815 9.53771 5.9564 9.49703 5.99703L6.43453 9.05953C6.3939 9.10021 6.34565 9.13248 6.29254 9.1545C6.23942 9.17651 6.18249 9.18784 6.125 9.18784C6.06751 9.18784 6.01058 9.17651 5.95746 9.1545C5.90435 9.13248 5.8561 9.10021 5.81547 9.05953L4.50297 7.74703C4.42088 7.66494 4.37476 7.5536 4.37476 7.4375C4.37476 7.3214 4.42088 7.21006 4.50297 7.12797C4.58506 7.04588 4.6964 6.99976 4.8125 6.99976C4.9286 6.99976 5.03994 7.04588 5.12203 7.12797L6.125 8.13148L8.87797 5.37797C8.9186 5.33729 8.96685 5.30502 9.01996 5.28301C9.07308 5.26099 9.13001 5.24966 9.1875 5.24966C9.24499 5.24966 9.30192 5.26099 9.35504 5.28301C9.40815 5.30502 9.4564 5.33729 9.49703 5.37797Z" fill="url(#paint1_linear_17025_273)" fill-opacity="0.6" />
+																<defs>
+																	<linearGradient id="paint0_linear_17025_273" x1="7" y1="1.3125" x2="7" y2="12.6875" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																	<linearGradient id="paint1_linear_17025_273" x1="7" y1="0.875" x2="7" y2="13.125" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																</defs>
+															</svg>
+
+														</span>
+														<span class="product-details__benefit-text">
+															<span class="product-details__benefit-text--highlight">Free</span> Sampler For Original, Lily And Rose Fragrances
+														</span>
+													</li>
+
+													<li class="product-details__benefit-item">
+														<span class="product-details__benefit-icon">
+															<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+																<path opacity="0.2" d="M12.6875 7C12.6875 7.68414 11.713 8.20039 11.4472 8.84242C11.1913 9.46148 11.5248 10.5186 11.0217 11.0217C10.5186 11.5248 9.46148 11.1913 8.84242 11.4472C8.20312 11.713 7.68359 12.6875 7 12.6875C6.31641 12.6875 5.79688 11.713 5.15758 11.4472C4.53852 11.1913 3.48141 11.5248 2.97828 11.0217C2.47516 10.5186 2.80875 9.46148 2.55281 8.84242C2.28703 8.20312 1.3125 7.68359 1.3125 7C1.3125 6.31641 2.28703 5.79688 2.55281 5.15758C2.80875 4.53906 2.47516 3.48141 2.97828 2.97828C3.48141 2.47516 4.53906 2.80875 5.15758 2.55281C5.79961 2.28703 6.31641 1.3125 7 1.3125C7.68359 1.3125 8.20312 2.28703 8.84242 2.55281C9.46148 2.80875 10.5186 2.47516 11.0217 2.97828C11.5248 3.48141 11.1913 4.53852 11.4472 5.15758C11.713 5.79961 12.6875 6.31641 12.6875 7Z" fill="url(#paint0_linear_17025_273)" fill-opacity="0.6" />
+																<path d="M12.3517 5.62297C12.1455 5.4075 11.9323 5.18547 11.8519 4.99023C11.7775 4.81141 11.7731 4.515 11.7688 4.22789C11.7605 3.69414 11.7518 3.0893 11.3313 2.66875C10.9107 2.2482 10.3059 2.23945 9.77211 2.23125C9.485 2.22687 9.18859 2.2225 9.00977 2.14812C8.81508 2.06773 8.5925 1.85445 8.37703 1.64828C7.99969 1.2857 7.57094 0.875 7 0.875C6.42906 0.875 6.00086 1.2857 5.62297 1.64828C5.4075 1.85445 5.18547 2.06773 4.99023 2.14812C4.8125 2.2225 4.515 2.22687 4.22789 2.23125C3.69414 2.23945 3.0893 2.2482 2.66875 2.66875C2.2482 3.0893 2.24219 3.69414 2.23125 4.22789C2.22687 4.515 2.2225 4.81141 2.14812 4.99023C2.06773 5.18492 1.85445 5.4075 1.64828 5.62297C1.2857 6.00031 0.875 6.42906 0.875 7C0.875 7.57094 1.2857 7.99914 1.64828 8.37703C1.85445 8.5925 2.06773 8.81453 2.14812 9.00977C2.2225 9.18859 2.22687 9.485 2.23125 9.77211C2.23945 10.3059 2.2482 10.9107 2.66875 11.3313C3.0893 11.7518 3.69414 11.7605 4.22789 11.7688C4.515 11.7731 4.81141 11.7775 4.99023 11.8519C5.18492 11.9323 5.4075 12.1455 5.62297 12.3517C6.00031 12.7143 6.42906 13.125 7 13.125C7.57094 13.125 7.99914 12.7143 8.37703 12.3517C8.5925 12.1455 8.81453 11.9323 9.00977 11.8519C9.18859 11.7775 9.485 11.7731 9.77211 11.7688C10.3059 11.7605 10.9107 11.7518 11.3313 11.3313C11.7518 10.9107 11.7605 10.3059 11.7688 9.77211C11.7731 9.485 11.7775 9.18859 11.8519 9.00977C11.9323 8.81508 12.1455 8.5925 12.3517 8.37703C12.7143 7.99969 13.125 7.57094 13.125 7C13.125 6.42906 12.7143 6.00086 12.3517 5.62297ZM11.7201 7.77164C11.4581 8.04508 11.1869 8.32781 11.043 8.67508C10.9052 9.00867 10.8992 9.38984 10.8938 9.75898C10.8883 10.1418 10.8823 10.5427 10.7122 10.7122C10.5421 10.8817 10.144 10.8883 9.75898 10.8938C9.38984 10.8992 9.00867 10.9052 8.67508 11.043C8.32781 11.1869 8.04508 11.4581 7.77164 11.7201C7.4982 11.982 7.21875 12.25 7 12.25C6.78125 12.25 6.49961 11.9809 6.22836 11.7201C5.95711 11.4592 5.67219 11.1869 5.32492 11.043C4.99133 10.9052 4.61016 10.8992 4.24102 10.8938C3.8582 10.8883 3.45734 10.8823 3.28781 10.7122C3.11828 10.5421 3.11172 10.144 3.10625 9.75898C3.10078 9.38984 3.09477 9.00867 2.95695 8.67508C2.81313 8.32781 2.54187 8.04508 2.27992 7.77164C2.01797 7.4982 1.75 7.21875 1.75 7C1.75 6.78125 2.01906 6.49961 2.27992 6.22836C2.54078 5.95711 2.81313 5.67219 2.95695 5.32492C3.09477 4.99133 3.10078 4.61016 3.10625 4.24102C3.11172 3.8582 3.11773 3.45734 3.28781 3.28781C3.45789 3.11828 3.85602 3.11172 4.24102 3.10625C4.61016 3.10078 4.99133 3.09477 5.32492 2.95695C5.67219 2.81313 5.95492 2.54187 6.22836 2.27992C6.5018 2.01797 6.78125 1.75 7 1.75C7.21875 1.75 7.50039 2.01906 7.77164 2.27992C8.04289 2.54078 8.32781 2.81313 8.67508 2.95695C9.00867 3.09477 9.38984 3.10078 9.75898 3.10625C10.1418 3.11172 10.5427 3.11773 10.7122 3.28781C10.8817 3.45789 10.8883 3.85602 10.8938 4.24102C10.8992 4.61016 10.9052 4.99133 11.043 5.32492C11.1869 5.67219 11.4581 5.95492 11.7201 6.22836C11.982 6.5018 12.25 6.78125 12.25 7C12.25 7.21875 11.9809 7.50039 11.7201 7.77164ZM9.49703 5.37797C9.53771 5.4186 9.56998 5.46685 9.592 5.51996C9.61401 5.57308 9.62534 5.63001 9.62534 5.6875C9.62534 5.74499 9.61401 5.80192 9.592 5.85504C9.56998 5.90815 9.53771 5.9564 9.49703 5.99703L6.43453 9.05953C6.3939 9.10021 6.34565 9.13248 6.29254 9.1545C6.23942 9.17651 6.18249 9.18784 6.125 9.18784C6.06751 9.18784 6.01058 9.17651 5.95746 9.1545C5.90435 9.13248 5.8561 9.10021 5.81547 9.05953L4.50297 7.74703C4.42088 7.66494 4.37476 7.5536 4.37476 7.4375C4.37476 7.3214 4.42088 7.21006 4.50297 7.12797C4.58506 7.04588 4.6964 6.99976 4.8125 6.99976C4.9286 6.99976 5.03994 7.04588 5.12203 7.12797L6.125 8.13148L8.87797 5.37797C8.9186 5.33729 8.96685 5.30502 9.01996 5.28301C9.07308 5.26099 9.13001 5.24966 9.1875 5.24966C9.24499 5.24966 9.30192 5.26099 9.35504 5.28301C9.40815 5.30502 9.4564 5.33729 9.49703 5.37797Z" fill="url(#paint1_linear_17025_273)" fill-opacity="0.6" />
+																<defs>
+																	<linearGradient id="paint0_linear_17025_273" x1="7" y1="1.3125" x2="7" y2="12.6875" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																	<linearGradient id="paint1_linear_17025_273" x1="7" y1="0.875" x2="7" y2="13.125" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																</defs>
+															</svg>
+														</span>
+														<span class="product-details__benefit-text product-details__benefit-text--highlight">
+															50% OFF Shipping
+														</span>
+													</li>
+
+													<li class="product-details__benefit-item">
+														<span class="product-details__benefit-icon">
+															<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+																<path opacity="0.2" d="M12.6875 7C12.6875 7.68414 11.713 8.20039 11.4472 8.84242C11.1913 9.46148 11.5248 10.5186 11.0217 11.0217C10.5186 11.5248 9.46148 11.1913 8.84242 11.4472C8.20312 11.713 7.68359 12.6875 7 12.6875C6.31641 12.6875 5.79688 11.713 5.15758 11.4472C4.53852 11.1913 3.48141 11.5248 2.97828 11.0217C2.47516 10.5186 2.80875 9.46148 2.55281 8.84242C2.28703 8.20312 1.3125 7.68359 1.3125 7C1.3125 6.31641 2.28703 5.79688 2.55281 5.15758C2.80875 4.53906 2.47516 3.48141 2.97828 2.97828C3.48141 2.47516 4.53906 2.80875 5.15758 2.55281C5.79961 2.28703 6.31641 1.3125 7 1.3125C7.68359 1.3125 8.20312 2.28703 8.84242 2.55281C9.46148 2.80875 10.5186 2.47516 11.0217 2.97828C11.5248 3.48141 11.1913 4.53852 11.4472 5.15758C11.713 5.79961 12.6875 6.31641 12.6875 7Z" fill="url(#paint0_linear_17025_273)" fill-opacity="0.6" />
+																<path d="M12.3517 5.62297C12.1455 5.4075 11.9323 5.18547 11.8519 4.99023C11.7775 4.81141 11.7731 4.515 11.7688 4.22789C11.7605 3.69414 11.7518 3.0893 11.3313 2.66875C10.9107 2.2482 10.3059 2.23945 9.77211 2.23125C9.485 2.22687 9.18859 2.2225 9.00977 2.14812C8.81508 2.06773 8.5925 1.85445 8.37703 1.64828C7.99969 1.2857 7.57094 0.875 7 0.875C6.42906 0.875 6.00086 1.2857 5.62297 1.64828C5.4075 1.85445 5.18547 2.06773 4.99023 2.14812C4.8125 2.2225 4.515 2.22687 4.22789 2.23125C3.69414 2.23945 3.0893 2.2482 2.66875 2.66875C2.2482 3.0893 2.24219 3.69414 2.23125 4.22789C2.22687 4.515 2.2225 4.81141 2.14812 4.99023C2.06773 5.18492 1.85445 5.4075 1.64828 5.62297C1.2857 6.00031 0.875 6.42906 0.875 7C0.875 7.57094 1.2857 7.99914 1.64828 8.37703C1.85445 8.5925 2.06773 8.81453 2.14812 9.00977C2.2225 9.18859 2.22687 9.485 2.23125 9.77211C2.23945 10.3059 2.2482 10.9107 2.66875 11.3313C3.0893 11.7518 3.69414 11.7605 4.22789 11.7688C4.515 11.7731 4.81141 11.7775 4.99023 11.8519C5.18492 11.9323 5.4075 12.1455 5.62297 12.3517C6.00031 12.7143 6.42906 13.125 7 13.125C7.57094 13.125 7.99914 12.7143 8.37703 12.3517C8.5925 12.1455 8.81453 11.9323 9.00977 11.8519C9.18859 11.7775 9.485 11.7731 9.77211 11.7688C10.3059 11.7605 10.9107 11.7518 11.3313 11.3313C11.7518 10.9107 11.7605 10.3059 11.7688 9.77211C11.7731 9.485 11.7775 9.18859 11.8519 9.00977C11.9323 8.81508 12.1455 8.5925 12.3517 8.37703C12.7143 7.99969 13.125 7.57094 13.125 7C13.125 6.42906 12.7143 6.00086 12.3517 5.62297ZM11.7201 7.77164C11.4581 8.04508 11.1869 8.32781 11.043 8.67508C10.9052 9.00867 10.8992 9.38984 10.8938 9.75898C10.8883 10.1418 10.8823 10.5427 10.7122 10.7122C10.5421 10.8817 10.144 10.8883 9.75898 10.8938C9.38984 10.8992 9.00867 10.9052 8.67508 11.043C8.32781 11.1869 8.04508 11.4581 7.77164 11.7201C7.4982 11.982 7.21875 12.25 7 12.25C6.78125 12.25 6.49961 11.9809 6.22836 11.7201C5.95711 11.4592 5.67219 11.1869 5.32492 11.043C4.99133 10.9052 4.61016 10.8992 4.24102 10.8938C3.8582 10.8883 3.45734 10.8823 3.28781 10.7122C3.11828 10.5421 3.11172 10.144 3.10625 9.75898C3.10078 9.38984 3.09477 9.00867 2.95695 8.67508C2.81313 8.32781 2.54187 8.04508 2.27992 7.77164C2.01797 7.4982 1.75 7.21875 1.75 7C1.75 6.78125 2.01906 6.49961 2.27992 6.22836C2.54078 5.95711 2.81313 5.67219 2.95695 5.32492C3.09477 4.99133 3.10078 4.61016 3.10625 4.24102C3.11172 3.8582 3.11773 3.45734 3.28781 3.28781C3.45789 3.11828 3.85602 3.11172 4.24102 3.10625C4.61016 3.10078 4.99133 3.09477 5.32492 2.95695C5.67219 2.81313 5.95492 2.54187 6.22836 2.27992C6.5018 2.01797 6.78125 1.75 7 1.75C7.21875 1.75 7.50039 2.01906 7.77164 2.27992C8.04289 2.54078 8.32781 2.81313 8.67508 2.95695C9.00867 3.09477 9.38984 3.10078 9.75898 3.10625C10.1418 3.11172 10.5427 3.11773 10.7122 3.28781C10.8817 3.45789 10.8883 3.85602 10.8938 4.24102C10.8992 4.61016 10.9052 4.99133 11.043 5.32492C11.1869 5.67219 11.4581 5.95492 11.7201 6.22836C11.982 6.5018 12.25 6.78125 12.25 7C12.25 7.21875 11.9809 7.50039 11.7201 7.77164ZM9.49703 5.37797C9.53771 5.4186 9.56998 5.46685 9.592 5.51996C9.61401 5.57308 9.62534 5.63001 9.62534 5.6875C9.62534 5.74499 9.61401 5.80192 9.592 5.85504C9.56998 5.90815 9.53771 5.9564 9.49703 5.99703L6.43453 9.05953C6.3939 9.10021 6.34565 9.13248 6.29254 9.1545C6.23942 9.17651 6.18249 9.18784 6.125 9.18784C6.06751 9.18784 6.01058 9.17651 5.95746 9.1545C5.90435 9.13248 5.8561 9.10021 5.81547 9.05953L4.50297 7.74703C4.42088 7.66494 4.37476 7.5536 4.37476 7.4375C4.37476 7.3214 4.42088 7.21006 4.50297 7.12797C4.58506 7.04588 4.6964 6.99976 4.8125 6.99976C4.9286 6.99976 5.03994 7.04588 5.12203 7.12797L6.125 8.13148L8.87797 5.37797C8.9186 5.33729 8.96685 5.30502 9.01996 5.28301C9.07308 5.26099 9.13001 5.24966 9.1875 5.24966C9.24499 5.24966 9.30192 5.26099 9.35504 5.28301C9.40815 5.30502 9.4564 5.33729 9.49703 5.37797Z" fill="url(#paint1_linear_17025_273)" fill-opacity="0.6" />
+																<defs>
+																	<linearGradient id="paint0_linear_17025_273" x1="7" y1="1.3125" x2="7" y2="12.6875" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																	<linearGradient id="paint1_linear_17025_273" x1="7" y1="0.875" x2="7" y2="13.125" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																</defs>
+															</svg>
+
+														</span>
+														<span class="product-details__benefit-text">
+															Pause Or Cancel Anytime After 3 Months Minimum
+														</span>
+													</li>
+
+													<li class="product-details__benefit-item">
+														<span class="product-details__benefit-icon">
+															<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+																<path opacity="0.2" d="M12.6875 7C12.6875 7.68414 11.713 8.20039 11.4472 8.84242C11.1913 9.46148 11.5248 10.5186 11.0217 11.0217C10.5186 11.5248 9.46148 11.1913 8.84242 11.4472C8.20312 11.713 7.68359 12.6875 7 12.6875C6.31641 12.6875 5.79688 11.713 5.15758 11.4472C4.53852 11.1913 3.48141 11.5248 2.97828 11.0217C2.47516 10.5186 2.80875 9.46148 2.55281 8.84242C2.28703 8.20312 1.3125 7.68359 1.3125 7C1.3125 6.31641 2.28703 5.79688 2.55281 5.15758C2.80875 4.53906 2.47516 3.48141 2.97828 2.97828C3.48141 2.47516 4.53906 2.80875 5.15758 2.55281C5.79961 2.28703 6.31641 1.3125 7 1.3125C7.68359 1.3125 8.20312 2.28703 8.84242 2.55281C9.46148 2.80875 10.5186 2.47516 11.0217 2.97828C11.5248 3.48141 11.1913 4.53852 11.4472 5.15758C11.713 5.79961 12.6875 6.31641 12.6875 7Z" fill="url(#paint0_linear_17025_273)" fill-opacity="0.6" />
+																<path d="M12.3517 5.62297C12.1455 5.4075 11.9323 5.18547 11.8519 4.99023C11.7775 4.81141 11.7731 4.515 11.7688 4.22789C11.7605 3.69414 11.7518 3.0893 11.3313 2.66875C10.9107 2.2482 10.3059 2.23945 9.77211 2.23125C9.485 2.22687 9.18859 2.2225 9.00977 2.14812C8.81508 2.06773 8.5925 1.85445 8.37703 1.64828C7.99969 1.2857 7.57094 0.875 7 0.875C6.42906 0.875 6.00086 1.2857 5.62297 1.64828C5.4075 1.85445 5.18547 2.06773 4.99023 2.14812C4.8125 2.2225 4.515 2.22687 4.22789 2.23125C3.69414 2.23945 3.0893 2.2482 2.66875 2.66875C2.2482 3.0893 2.24219 3.69414 2.23125 4.22789C2.22687 4.515 2.2225 4.81141 2.14812 4.99023C2.06773 5.18492 1.85445 5.4075 1.64828 5.62297C1.2857 6.00031 0.875 6.42906 0.875 7C0.875 7.57094 1.2857 7.99914 1.64828 8.37703C1.85445 8.5925 2.06773 8.81453 2.14812 9.00977C2.2225 9.18859 2.22687 9.485 2.23125 9.77211C2.23945 10.3059 2.2482 10.9107 2.66875 11.3313C3.0893 11.7518 3.69414 11.7605 4.22789 11.7688C4.515 11.7731 4.81141 11.7775 4.99023 11.8519C5.18492 11.9323 5.4075 12.1455 5.62297 12.3517C6.00031 12.7143 6.42906 13.125 7 13.125C7.57094 13.125 7.99914 12.7143 8.37703 12.3517C8.5925 12.1455 8.81453 11.9323 9.00977 11.8519C9.18859 11.7775 9.485 11.7731 9.77211 11.7688C10.3059 11.7605 10.9107 11.7518 11.3313 11.3313C11.7518 10.9107 11.7605 10.3059 11.7688 9.77211C11.7731 9.485 11.7775 9.18859 11.8519 9.00977C11.9323 8.81508 12.1455 8.5925 12.3517 8.37703C12.7143 7.99969 13.125 7.57094 13.125 7C13.125 6.42906 12.7143 6.00086 12.3517 5.62297ZM11.7201 7.77164C11.4581 8.04508 11.1869 8.32781 11.043 8.67508C10.9052 9.00867 10.8992 9.38984 10.8938 9.75898C10.8883 10.1418 10.8823 10.5427 10.7122 10.7122C10.5421 10.8817 10.144 10.8883 9.75898 10.8938C9.38984 10.8992 9.00867 10.9052 8.67508 11.043C8.32781 11.1869 8.04508 11.4581 7.77164 11.7201C7.4982 11.982 7.21875 12.25 7 12.25C6.78125 12.25 6.49961 11.9809 6.22836 11.7201C5.95711 11.4592 5.67219 11.1869 5.32492 11.043C4.99133 10.9052 4.61016 10.8992 4.24102 10.8938C3.8582 10.8883 3.45734 10.8823 3.28781 10.7122C3.11828 10.5421 3.11172 10.144 3.10625 9.75898C3.10078 9.38984 3.09477 9.00867 2.95695 8.67508C2.81313 8.32781 2.54187 8.04508 2.27992 7.77164C2.01797 7.4982 1.75 7.21875 1.75 7C1.75 6.78125 2.01906 6.49961 2.27992 6.22836C2.54078 5.95711 2.81313 5.67219 2.95695 5.32492C3.09477 4.99133 3.10078 4.61016 3.10625 4.24102C3.11172 3.8582 3.11773 3.45734 3.28781 3.28781C3.45789 3.11828 3.85602 3.11172 4.24102 3.10625C4.61016 3.10078 4.99133 3.09477 5.32492 2.95695C5.67219 2.81313 5.95492 2.54187 6.22836 2.27992C6.5018 2.01797 6.78125 1.75 7 1.75C7.21875 1.75 7.50039 2.01906 7.77164 2.27992C8.04289 2.54078 8.32781 2.81313 8.67508 2.95695C9.00867 3.09477 9.38984 3.10078 9.75898 3.10625C10.1418 3.11172 10.5427 3.11773 10.7122 3.28781C10.8817 3.45789 10.8883 3.85602 10.8938 4.24102C10.8992 4.61016 10.9052 4.99133 11.043 5.32492C11.1869 5.67219 11.4581 5.95492 11.7201 6.22836C11.982 6.5018 12.25 6.78125 12.25 7C12.25 7.21875 11.9809 7.50039 11.7201 7.77164ZM9.49703 5.37797C9.53771 5.4186 9.56998 5.46685 9.592 5.51996C9.61401 5.57308 9.62534 5.63001 9.62534 5.6875C9.62534 5.74499 9.61401 5.80192 9.592 5.85504C9.56998 5.90815 9.53771 5.9564 9.49703 5.99703L6.43453 9.05953C6.3939 9.10021 6.34565 9.13248 6.29254 9.1545C6.23942 9.17651 6.18249 9.18784 6.125 9.18784C6.06751 9.18784 6.01058 9.17651 5.95746 9.1545C5.90435 9.13248 5.8561 9.10021 5.81547 9.05953L4.50297 7.74703C4.42088 7.66494 4.37476 7.5536 4.37476 7.4375C4.37476 7.3214 4.42088 7.21006 4.50297 7.12797C4.58506 7.04588 4.6964 6.99976 4.8125 6.99976C4.9286 6.99976 5.03994 7.04588 5.12203 7.12797L6.125 8.13148L8.87797 5.37797C8.9186 5.33729 8.96685 5.30502 9.01996 5.28301C9.07308 5.26099 9.13001 5.24966 9.1875 5.24966C9.24499 5.24966 9.30192 5.26099 9.35504 5.28301C9.40815 5.30502 9.4564 5.33729 9.49703 5.37797Z" fill="url(#paint1_linear_17025_273)" fill-opacity="0.6" />
+																<defs>
+																	<linearGradient id="paint0_linear_17025_273" x1="7" y1="1.3125" x2="7" y2="12.6875" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																	<linearGradient id="paint1_linear_17025_273" x1="7" y1="0.875" x2="7" y2="13.125" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																</defs>
+															</svg>
+														</span>
+														<span class="product-details__benefit-text">
+															28 Day Money Back Guarantee*
+														</span>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+						</div>
+
+						<!-- Double Subscription -->
+						<div class="product-details__subscription-item">
+
+							<div class="product-details__subscription-container">
+								<label for="subscription-double" class="product-details__subscription-label">
+									<input type="radio" id="subscription-double" name="subscription" class="product-details__subscription-radio">
+
+									<div class="product-details__subscription-info">
+										<span class="product-details__subscription-title">
+											Double Subscription
+										</span>
+
+										<span class="product-details__subscription-price">
+											$169.99
+											<span class="product-details__subscription-price--original">$146</span>
+										</span>
+
+									</div>
+								</label>
+
+								<div class="product-details__subscription-content">
+									<div class="product-details__subscription-content-container">
+										<div class="product-details__subscription-content-inner">
+											<div class="product-details__fragrance-selector">
+												<p class="product-details__fragrance-selector-title">Choose a Fragrance 1</p>
+
+												<div class="product-details__fragrance">
+													<label for="fragrance-1-original" class="product-details__fragrance-label product-details__fragrance--best">
+														<div class="product-details__fragrance-info">
+															<input type="radio" id="fragrance-1-original" name="fragrance-1" class="product-details__fragrance-radio" checked>
+															<span class="product-details__fragrance-name">Original</span>
+														</div>
+
+														<div class="product-details__fragrance-image">
+															<img src="./assets/images/original.webp" loading="lazy" alt="Original Fragrance">
+														</div>
+													</label>
+
+													<label for="fragrance-1-lily" class="product-details__fragrance-label">
+														<div class="product-details__fragrance-info">
+															<input type="radio" id="fragrance-1-lily" name="fragrance-1" class="product-details__fragrance-radio">
+															<span class="product-details__fragrance-name">Lily</span>
+														</div>
+
+														<div class="product-details__fragrance-image">
+															<img src="./assets/images/lily.webp" loading="lazy" alt="Lily Fragrance">
+														</div>
+													</label>
+
+													<label for="fragrance-1-rose" class="product-details__fragrance-label">
+														<div class="product-details__fragrance-info">
+															<input type="radio" id="fragrance-1-rose" name="fragrance-1" class="product-details__fragrance-radio">
+															<span class="product-details__fragrance-name">Rose</span>
+														</div>
+
+														<div class="product-details__fragrance-image">
+															<img src="./assets/images/rose.webp" loading="lazy" alt="Rose Fragrance">
+														</div>
+													</label>
+												</div>
+											</div>
+
+											<div class="product-details__fragrance-selector product-details__fragrance-selector--second">
+												<p class="product-details__fragrance-selector-title">Choose a Fragrance 2</p>
+
+												<div class="product-details__fragrance">
+													<label for="fragrance-2-original" class="product-details__fragrance-label product-details__fragrance--best">
+														<div class="product-details__fragrance-info">
+															<input type="radio" id="fragrance-2-original" name="fragrance-2" class="product-details__fragrance-radio" checked>
+															<span class="product-details__fragrance-name">Original</span>
+														</div>
+
+														<div class="product-details__fragrance-image">
+															<img src="./assets/images/original.webp" loading="lazy" alt="Original Fragrance">
+														</div>
+													</label>
+
+													<label for="fragrance-2-lily" class="product-details__fragrance-label">
+														<div class="product-details__fragrance-info">
+															<input type="radio" id="fragrance-2-lily" name="fragrance-2" class="product-details__fragrance-radio">
+															<span class="product-details__fragrance-name">Lily</span>
+														</div>
+
+														<div class="product-details__fragrance-image">
+															<img src="./assets/images/lily.webp" loading="lazy" alt="Lily Fragrance">
+														</div>
+													</label>
+
+													<label for="fragrance-2-rose" class="product-details__fragrance-label">
+														<div class="product-details__fragrance-info">
+															<input type="radio" id="fragrance-2-rose" name="fragrance-2" class="product-details__fragrance-radio">
+															<span class="product-details__fragrance-name">Rose</span>
+														</div>
+
+														<div class="product-details__fragrance-image">
+															<img src="./assets/images/rose.webp" loading="lazy" alt="Rose Fragrance">
+														</div>
+													</label>
+												</div>
+											</div>
+
+											<div class="product-details__whats-included">
+												<p class="product-details__fragrance-selector-title">What’s Included:</p>
+
+												<div class="product-details__included-options">
+													<div class="product-details__included-card product-details__included-card-left">
+														<p class="product-details__included-title">
+															Every 30 Days
+														</p>
+
+														<div class="product-details__included-image">
+															<img src="./assets/images/original.webp" loading="lazy" alt="Subscription bottle">
+														</div>
+													</div>
+
+													<div class="product-details__included-card product-details__included-card-right">
+														<p class="product-details__included-title">
+															One Time <span class="product-details__included-free">(Free)</span>
+														</p>
+
+														<div class="product-details__included-images">
+															<img src="./assets/images/original.webp" loading="lazy" alt="Original bottle">
+															<img src="./assets/images/lily.webp" loading="lazy" alt="Lily bottle">
+															<img src="./assets/images/rose.webp" loading="lazy" alt="Rose bottle">
+														</div>
+													</div>
+
+												</div>
+											</div>
+
+											<div class="product-details__benefits">
+												<ul class="product-details__benefits-list">
+													<li class="product-details__benefit-item">
+														<span class="product-details__benefit-icon">
+															<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+																<path opacity="0.2" d="M12.6875 7C12.6875 7.68414 11.713 8.20039 11.4472 8.84242C11.1913 9.46148 11.5248 10.5186 11.0217 11.0217C10.5186 11.5248 9.46148 11.1913 8.84242 11.4472C8.20312 11.713 7.68359 12.6875 7 12.6875C6.31641 12.6875 5.79688 11.713 5.15758 11.4472C4.53852 11.1913 3.48141 11.5248 2.97828 11.0217C2.47516 10.5186 2.80875 9.46148 2.55281 8.84242C2.28703 8.20312 1.3125 7.68359 1.3125 7C1.3125 6.31641 2.28703 5.79688 2.55281 5.15758C2.80875 4.53906 2.47516 3.48141 2.97828 2.97828C3.48141 2.47516 4.53906 2.80875 5.15758 2.55281C5.79961 2.28703 6.31641 1.3125 7 1.3125C7.68359 1.3125 8.20312 2.28703 8.84242 2.55281C9.46148 2.80875 10.5186 2.47516 11.0217 2.97828C11.5248 3.48141 11.1913 4.53852 11.4472 5.15758C11.713 5.79961 12.6875 6.31641 12.6875 7Z" fill="url(#paint0_linear_17025_273)" fill-opacity="0.6" />
+																<path d="M12.3517 5.62297C12.1455 5.4075 11.9323 5.18547 11.8519 4.99023C11.7775 4.81141 11.7731 4.515 11.7688 4.22789C11.7605 3.69414 11.7518 3.0893 11.3313 2.66875C10.9107 2.2482 10.3059 2.23945 9.77211 2.23125C9.485 2.22687 9.18859 2.2225 9.00977 2.14812C8.81508 2.06773 8.5925 1.85445 8.37703 1.64828C7.99969 1.2857 7.57094 0.875 7 0.875C6.42906 0.875 6.00086 1.2857 5.62297 1.64828C5.4075 1.85445 5.18547 2.06773 4.99023 2.14812C4.8125 2.2225 4.515 2.22687 4.22789 2.23125C3.69414 2.23945 3.0893 2.2482 2.66875 2.66875C2.2482 3.0893 2.24219 3.69414 2.23125 4.22789C2.22687 4.515 2.2225 4.81141 2.14812 4.99023C2.06773 5.18492 1.85445 5.4075 1.64828 5.62297C1.2857 6.00031 0.875 6.42906 0.875 7C0.875 7.57094 1.2857 7.99914 1.64828 8.37703C1.85445 8.5925 2.06773 8.81453 2.14812 9.00977C2.2225 9.18859 2.22687 9.485 2.23125 9.77211C2.23945 10.3059 2.2482 10.9107 2.66875 11.3313C3.0893 11.7518 3.69414 11.7605 4.22789 11.7688C4.515 11.7731 4.81141 11.7775 4.99023 11.8519C5.18492 11.9323 5.4075 12.1455 5.62297 12.3517C6.00031 12.7143 6.42906 13.125 7 13.125C7.57094 13.125 7.99914 12.7143 8.37703 12.3517C8.5925 12.1455 8.81453 11.9323 9.00977 11.8519C9.18859 11.7775 9.485 11.7731 9.77211 11.7688C10.3059 11.7605 10.9107 11.7518 11.3313 11.3313C11.7518 10.9107 11.7605 10.3059 11.7688 9.77211C11.7731 9.485 11.7775 9.18859 11.8519 9.00977C11.9323 8.81508 12.1455 8.5925 12.3517 8.37703C12.7143 7.99969 13.125 7.57094 13.125 7C13.125 6.42906 12.7143 6.00086 12.3517 5.62297ZM11.7201 7.77164C11.4581 8.04508 11.1869 8.32781 11.043 8.67508C10.9052 9.00867 10.8992 9.38984 10.8938 9.75898C10.8883 10.1418 10.8823 10.5427 10.7122 10.7122C10.5421 10.8817 10.144 10.8883 9.75898 10.8938C9.38984 10.8992 9.00867 10.9052 8.67508 11.043C8.32781 11.1869 8.04508 11.4581 7.77164 11.7201C7.4982 11.982 7.21875 12.25 7 12.25C6.78125 12.25 6.49961 11.9809 6.22836 11.7201C5.95711 11.4592 5.67219 11.1869 5.32492 11.043C4.99133 10.9052 4.61016 10.8992 4.24102 10.8938C3.8582 10.8883 3.45734 10.8823 3.28781 10.7122C3.11828 10.5421 3.11172 10.144 3.10625 9.75898C3.10078 9.38984 3.09477 9.00867 2.95695 8.67508C2.81313 8.32781 2.54187 8.04508 2.27992 7.77164C2.01797 7.4982 1.75 7.21875 1.75 7C1.75 6.78125 2.01906 6.49961 2.27992 6.22836C2.54078 5.95711 2.81313 5.67219 2.95695 5.32492C3.09477 4.99133 3.10078 4.61016 3.10625 4.24102C3.11172 3.8582 3.11773 3.45734 3.28781 3.28781C3.45789 3.11828 3.85602 3.11172 4.24102 3.10625C4.61016 3.10078 4.99133 3.09477 5.32492 2.95695C5.67219 2.81313 5.95492 2.54187 6.22836 2.27992C6.5018 2.01797 6.78125 1.75 7 1.75C7.21875 1.75 7.50039 2.01906 7.77164 2.27992C8.04289 2.54078 8.32781 2.81313 8.67508 2.95695C9.00867 3.09477 9.38984 3.10078 9.75898 3.10625C10.1418 3.11172 10.5427 3.11773 10.7122 3.28781C10.8817 3.45789 10.8883 3.85602 10.8938 4.24102C10.8992 4.61016 10.9052 4.99133 11.043 5.32492C11.1869 5.67219 11.4581 5.95492 11.7201 6.22836C11.982 6.5018 12.25 6.78125 12.25 7C12.25 7.21875 11.9809 7.50039 11.7201 7.77164ZM9.49703 5.37797C9.53771 5.4186 9.56998 5.46685 9.592 5.51996C9.61401 5.57308 9.62534 5.63001 9.62534 5.6875C9.62534 5.74499 9.61401 5.80192 9.592 5.85504C9.56998 5.90815 9.53771 5.9564 9.49703 5.99703L6.43453 9.05953C6.3939 9.10021 6.34565 9.13248 6.29254 9.1545C6.23942 9.17651 6.18249 9.18784 6.125 9.18784C6.06751 9.18784 6.01058 9.17651 5.95746 9.1545C5.90435 9.13248 5.8561 9.10021 5.81547 9.05953L4.50297 7.74703C4.42088 7.66494 4.37476 7.5536 4.37476 7.4375C4.37476 7.3214 4.42088 7.21006 4.50297 7.12797C4.58506 7.04588 4.6964 6.99976 4.8125 6.99976C4.9286 6.99976 5.03994 7.04588 5.12203 7.12797L6.125 8.13148L8.87797 5.37797C8.9186 5.33729 8.96685 5.30502 9.01996 5.28301C9.07308 5.26099 9.13001 5.24966 9.1875 5.24966C9.24499 5.24966 9.30192 5.26099 9.35504 5.28301C9.40815 5.30502 9.4564 5.33729 9.49703 5.37797Z" fill="url(#paint1_linear_17025_273)" fill-opacity="0.6" />
+																<defs>
+																	<linearGradient id="paint0_linear_17025_273" x1="7" y1="1.3125" x2="7" y2="12.6875" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																	<linearGradient id="paint1_linear_17025_273" x1="7" y1="0.875" x2="7" y2="13.125" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																</defs>
+															</svg>
+														</span>
+														<span class="product-details__benefit-text">
+															1 Bottle Shipped Monthly
+														</span>
+													</li>
+
+													<li class="product-details__benefit-item">
+														<span class="product-details__benefit-icon">
+															<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+																<path opacity="0.2" d="M12.6875 7C12.6875 7.68414 11.713 8.20039 11.4472 8.84242C11.1913 9.46148 11.5248 10.5186 11.0217 11.0217C10.5186 11.5248 9.46148 11.1913 8.84242 11.4472C8.20312 11.713 7.68359 12.6875 7 12.6875C6.31641 12.6875 5.79688 11.713 5.15758 11.4472C4.53852 11.1913 3.48141 11.5248 2.97828 11.0217C2.47516 10.5186 2.80875 9.46148 2.55281 8.84242C2.28703 8.20312 1.3125 7.68359 1.3125 7C1.3125 6.31641 2.28703 5.79688 2.55281 5.15758C2.80875 4.53906 2.47516 3.48141 2.97828 2.97828C3.48141 2.47516 4.53906 2.80875 5.15758 2.55281C5.79961 2.28703 6.31641 1.3125 7 1.3125C7.68359 1.3125 8.20312 2.28703 8.84242 2.55281C9.46148 2.80875 10.5186 2.47516 11.0217 2.97828C11.5248 3.48141 11.1913 4.53852 11.4472 5.15758C11.713 5.79961 12.6875 6.31641 12.6875 7Z" fill="url(#paint0_linear_17025_273)" fill-opacity="0.6" />
+																<path d="M12.3517 5.62297C12.1455 5.4075 11.9323 5.18547 11.8519 4.99023C11.7775 4.81141 11.7731 4.515 11.7688 4.22789C11.7605 3.69414 11.7518 3.0893 11.3313 2.66875C10.9107 2.2482 10.3059 2.23945 9.77211 2.23125C9.485 2.22687 9.18859 2.2225 9.00977 2.14812C8.81508 2.06773 8.5925 1.85445 8.37703 1.64828C7.99969 1.2857 7.57094 0.875 7 0.875C6.42906 0.875 6.00086 1.2857 5.62297 1.64828C5.4075 1.85445 5.18547 2.06773 4.99023 2.14812C4.8125 2.2225 4.515 2.22687 4.22789 2.23125C3.69414 2.23945 3.0893 2.2482 2.66875 2.66875C2.2482 3.0893 2.24219 3.69414 2.23125 4.22789C2.22687 4.515 2.2225 4.81141 2.14812 4.99023C2.06773 5.18492 1.85445 5.4075 1.64828 5.62297C1.2857 6.00031 0.875 6.42906 0.875 7C0.875 7.57094 1.2857 7.99914 1.64828 8.37703C1.85445 8.5925 2.06773 8.81453 2.14812 9.00977C2.2225 9.18859 2.22687 9.485 2.23125 9.77211C2.23945 10.3059 2.2482 10.9107 2.66875 11.3313C3.0893 11.7518 3.69414 11.7605 4.22789 11.7688C4.515 11.7731 4.81141 11.7775 4.99023 11.8519C5.18492 11.9323 5.4075 12.1455 5.62297 12.3517C6.00031 12.7143 6.42906 13.125 7 13.125C7.57094 13.125 7.99914 12.7143 8.37703 12.3517C8.5925 12.1455 8.81453 11.9323 9.00977 11.8519C9.18859 11.7775 9.485 11.7731 9.77211 11.7688C10.3059 11.7605 10.9107 11.7518 11.3313 11.3313C11.7518 10.9107 11.7605 10.3059 11.7688 9.77211C11.7731 9.485 11.7775 9.18859 11.8519 9.00977C11.9323 8.81508 12.1455 8.5925 12.3517 8.37703C12.7143 7.99969 13.125 7.57094 13.125 7C13.125 6.42906 12.7143 6.00086 12.3517 5.62297ZM11.7201 7.77164C11.4581 8.04508 11.1869 8.32781 11.043 8.67508C10.9052 9.00867 10.8992 9.38984 10.8938 9.75898C10.8883 10.1418 10.8823 10.5427 10.7122 10.7122C10.5421 10.8817 10.144 10.8883 9.75898 10.8938C9.38984 10.8992 9.00867 10.9052 8.67508 11.043C8.32781 11.1869 8.04508 11.4581 7.77164 11.7201C7.4982 11.982 7.21875 12.25 7 12.25C6.78125 12.25 6.49961 11.9809 6.22836 11.7201C5.95711 11.4592 5.67219 11.1869 5.32492 11.043C4.99133 10.9052 4.61016 10.8992 4.24102 10.8938C3.8582 10.8883 3.45734 10.8823 3.28781 10.7122C3.11828 10.5421 3.11172 10.144 3.10625 9.75898C3.10078 9.38984 3.09477 9.00867 2.95695 8.67508C2.81313 8.32781 2.54187 8.04508 2.27992 7.77164C2.01797 7.4982 1.75 7.21875 1.75 7C1.75 6.78125 2.01906 6.49961 2.27992 6.22836C2.54078 5.95711 2.81313 5.67219 2.95695 5.32492C3.09477 4.99133 3.10078 4.61016 3.10625 4.24102C3.11172 3.8582 3.11773 3.45734 3.28781 3.28781C3.45789 3.11828 3.85602 3.11172 4.24102 3.10625C4.61016 3.10078 4.99133 3.09477 5.32492 2.95695C5.67219 2.81313 5.95492 2.54187 6.22836 2.27992C6.5018 2.01797 6.78125 1.75 7 1.75C7.21875 1.75 7.50039 2.01906 7.77164 2.27992C8.04289 2.54078 8.32781 2.81313 8.67508 2.95695C9.00867 3.09477 9.38984 3.10078 9.75898 3.10625C10.1418 3.11172 10.5427 3.11773 10.7122 3.28781C10.8817 3.45789 10.8883 3.85602 10.8938 4.24102C10.8992 4.61016 10.9052 4.99133 11.043 5.32492C11.1869 5.67219 11.4581 5.95492 11.7201 6.22836C11.982 6.5018 12.25 6.78125 12.25 7C12.25 7.21875 11.9809 7.50039 11.7201 7.77164ZM9.49703 5.37797C9.53771 5.4186 9.56998 5.46685 9.592 5.51996C9.61401 5.57308 9.62534 5.63001 9.62534 5.6875C9.62534 5.74499 9.61401 5.80192 9.592 5.85504C9.56998 5.90815 9.53771 5.9564 9.49703 5.99703L6.43453 9.05953C6.3939 9.10021 6.34565 9.13248 6.29254 9.1545C6.23942 9.17651 6.18249 9.18784 6.125 9.18784C6.06751 9.18784 6.01058 9.17651 5.95746 9.1545C5.90435 9.13248 5.8561 9.10021 5.81547 9.05953L4.50297 7.74703C4.42088 7.66494 4.37476 7.5536 4.37476 7.4375C4.37476 7.3214 4.42088 7.21006 4.50297 7.12797C4.58506 7.04588 4.6964 6.99976 4.8125 6.99976C4.9286 6.99976 5.03994 7.04588 5.12203 7.12797L6.125 8.13148L8.87797 5.37797C8.9186 5.33729 8.96685 5.30502 9.01996 5.28301C9.07308 5.26099 9.13001 5.24966 9.1875 5.24966C9.24499 5.24966 9.30192 5.26099 9.35504 5.28301C9.40815 5.30502 9.4564 5.33729 9.49703 5.37797Z" fill="url(#paint1_linear_17025_273)" fill-opacity="0.6" />
+																<defs>
+																	<linearGradient id="paint0_linear_17025_273" x1="7" y1="1.3125" x2="7" y2="12.6875" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																	<linearGradient id="paint1_linear_17025_273" x1="7" y1="0.875" x2="7" y2="13.125" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																</defs>
+															</svg>
+
+														</span>
+														<span class="product-details__benefit-text">
+															<span class="product-details__benefit-text--highlight">Free</span> Sampler For Original, Lily And Rose Fragrances
+														</span>
+													</li>
+
+													<li class="product-details__benefit-item">
+														<span class="product-details__benefit-icon">
+															<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+																<path opacity="0.2" d="M12.6875 7C12.6875 7.68414 11.713 8.20039 11.4472 8.84242C11.1913 9.46148 11.5248 10.5186 11.0217 11.0217C10.5186 11.5248 9.46148 11.1913 8.84242 11.4472C8.20312 11.713 7.68359 12.6875 7 12.6875C6.31641 12.6875 5.79688 11.713 5.15758 11.4472C4.53852 11.1913 3.48141 11.5248 2.97828 11.0217C2.47516 10.5186 2.80875 9.46148 2.55281 8.84242C2.28703 8.20312 1.3125 7.68359 1.3125 7C1.3125 6.31641 2.28703 5.79688 2.55281 5.15758C2.80875 4.53906 2.47516 3.48141 2.97828 2.97828C3.48141 2.47516 4.53906 2.80875 5.15758 2.55281C5.79961 2.28703 6.31641 1.3125 7 1.3125C7.68359 1.3125 8.20312 2.28703 8.84242 2.55281C9.46148 2.80875 10.5186 2.47516 11.0217 2.97828C11.5248 3.48141 11.1913 4.53852 11.4472 5.15758C11.713 5.79961 12.6875 6.31641 12.6875 7Z" fill="url(#paint0_linear_17025_273)" fill-opacity="0.6" />
+																<path d="M12.3517 5.62297C12.1455 5.4075 11.9323 5.18547 11.8519 4.99023C11.7775 4.81141 11.7731 4.515 11.7688 4.22789C11.7605 3.69414 11.7518 3.0893 11.3313 2.66875C10.9107 2.2482 10.3059 2.23945 9.77211 2.23125C9.485 2.22687 9.18859 2.2225 9.00977 2.14812C8.81508 2.06773 8.5925 1.85445 8.37703 1.64828C7.99969 1.2857 7.57094 0.875 7 0.875C6.42906 0.875 6.00086 1.2857 5.62297 1.64828C5.4075 1.85445 5.18547 2.06773 4.99023 2.14812C4.8125 2.2225 4.515 2.22687 4.22789 2.23125C3.69414 2.23945 3.0893 2.2482 2.66875 2.66875C2.2482 3.0893 2.24219 3.69414 2.23125 4.22789C2.22687 4.515 2.2225 4.81141 2.14812 4.99023C2.06773 5.18492 1.85445 5.4075 1.64828 5.62297C1.2857 6.00031 0.875 6.42906 0.875 7C0.875 7.57094 1.2857 7.99914 1.64828 8.37703C1.85445 8.5925 2.06773 8.81453 2.14812 9.00977C2.2225 9.18859 2.22687 9.485 2.23125 9.77211C2.23945 10.3059 2.2482 10.9107 2.66875 11.3313C3.0893 11.7518 3.69414 11.7605 4.22789 11.7688C4.515 11.7731 4.81141 11.7775 4.99023 11.8519C5.18492 11.9323 5.4075 12.1455 5.62297 12.3517C6.00031 12.7143 6.42906 13.125 7 13.125C7.57094 13.125 7.99914 12.7143 8.37703 12.3517C8.5925 12.1455 8.81453 11.9323 9.00977 11.8519C9.18859 11.7775 9.485 11.7731 9.77211 11.7688C10.3059 11.7605 10.9107 11.7518 11.3313 11.3313C11.7518 10.9107 11.7605 10.3059 11.7688 9.77211C11.7731 9.485 11.7775 9.18859 11.8519 9.00977C11.9323 8.81508 12.1455 8.5925 12.3517 8.37703C12.7143 7.99969 13.125 7.57094 13.125 7C13.125 6.42906 12.7143 6.00086 12.3517 5.62297ZM11.7201 7.77164C11.4581 8.04508 11.1869 8.32781 11.043 8.67508C10.9052 9.00867 10.8992 9.38984 10.8938 9.75898C10.8883 10.1418 10.8823 10.5427 10.7122 10.7122C10.5421 10.8817 10.144 10.8883 9.75898 10.8938C9.38984 10.8992 9.00867 10.9052 8.67508 11.043C8.32781 11.1869 8.04508 11.4581 7.77164 11.7201C7.4982 11.982 7.21875 12.25 7 12.25C6.78125 12.25 6.49961 11.9809 6.22836 11.7201C5.95711 11.4592 5.67219 11.1869 5.32492 11.043C4.99133 10.9052 4.61016 10.8992 4.24102 10.8938C3.8582 10.8883 3.45734 10.8823 3.28781 10.7122C3.11828 10.5421 3.11172 10.144 3.10625 9.75898C3.10078 9.38984 3.09477 9.00867 2.95695 8.67508C2.81313 8.32781 2.54187 8.04508 2.27992 7.77164C2.01797 7.4982 1.75 7.21875 1.75 7C1.75 6.78125 2.01906 6.49961 2.27992 6.22836C2.54078 5.95711 2.81313 5.67219 2.95695 5.32492C3.09477 4.99133 3.10078 4.61016 3.10625 4.24102C3.11172 3.8582 3.11773 3.45734 3.28781 3.28781C3.45789 3.11828 3.85602 3.11172 4.24102 3.10625C4.61016 3.10078 4.99133 3.09477 5.32492 2.95695C5.67219 2.81313 5.95492 2.54187 6.22836 2.27992C6.5018 2.01797 6.78125 1.75 7 1.75C7.21875 1.75 7.50039 2.01906 7.77164 2.27992C8.04289 2.54078 8.32781 2.81313 8.67508 2.95695C9.00867 3.09477 9.38984 3.10078 9.75898 3.10625C10.1418 3.11172 10.5427 3.11773 10.7122 3.28781C10.8817 3.45789 10.8883 3.85602 10.8938 4.24102C10.8992 4.61016 10.9052 4.99133 11.043 5.32492C11.1869 5.67219 11.4581 5.95492 11.7201 6.22836C11.982 6.5018 12.25 6.78125 12.25 7C12.25 7.21875 11.9809 7.50039 11.7201 7.77164ZM9.49703 5.37797C9.53771 5.4186 9.56998 5.46685 9.592 5.51996C9.61401 5.57308 9.62534 5.63001 9.62534 5.6875C9.62534 5.74499 9.61401 5.80192 9.592 5.85504C9.56998 5.90815 9.53771 5.9564 9.49703 5.99703L6.43453 9.05953C6.3939 9.10021 6.34565 9.13248 6.29254 9.1545C6.23942 9.17651 6.18249 9.18784 6.125 9.18784C6.06751 9.18784 6.01058 9.17651 5.95746 9.1545C5.90435 9.13248 5.8561 9.10021 5.81547 9.05953L4.50297 7.74703C4.42088 7.66494 4.37476 7.5536 4.37476 7.4375C4.37476 7.3214 4.42088 7.21006 4.50297 7.12797C4.58506 7.04588 4.6964 6.99976 4.8125 6.99976C4.9286 6.99976 5.03994 7.04588 5.12203 7.12797L6.125 8.13148L8.87797 5.37797C8.9186 5.33729 8.96685 5.30502 9.01996 5.28301C9.07308 5.26099 9.13001 5.24966 9.1875 5.24966C9.24499 5.24966 9.30192 5.26099 9.35504 5.28301C9.40815 5.30502 9.4564 5.33729 9.49703 5.37797Z" fill="url(#paint1_linear_17025_273)" fill-opacity="0.6" />
+																<defs>
+																	<linearGradient id="paint0_linear_17025_273" x1="7" y1="1.3125" x2="7" y2="12.6875" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																	<linearGradient id="paint1_linear_17025_273" x1="7" y1="0.875" x2="7" y2="13.125" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																</defs>
+															</svg>
+														</span>
+														<span class="product-details__benefit-text product-details__benefit-text--highlight">
+															50% OFF Shipping
+														</span>
+													</li>
+
+													<li class="product-details__benefit-item">
+														<span class="product-details__benefit-icon">
+															<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+																<path opacity="0.2" d="M12.6875 7C12.6875 7.68414 11.713 8.20039 11.4472 8.84242C11.1913 9.46148 11.5248 10.5186 11.0217 11.0217C10.5186 11.5248 9.46148 11.1913 8.84242 11.4472C8.20312 11.713 7.68359 12.6875 7 12.6875C6.31641 12.6875 5.79688 11.713 5.15758 11.4472C4.53852 11.1913 3.48141 11.5248 2.97828 11.0217C2.47516 10.5186 2.80875 9.46148 2.55281 8.84242C2.28703 8.20312 1.3125 7.68359 1.3125 7C1.3125 6.31641 2.28703 5.79688 2.55281 5.15758C2.80875 4.53906 2.47516 3.48141 2.97828 2.97828C3.48141 2.47516 4.53906 2.80875 5.15758 2.55281C5.79961 2.28703 6.31641 1.3125 7 1.3125C7.68359 1.3125 8.20312 2.28703 8.84242 2.55281C9.46148 2.80875 10.5186 2.47516 11.0217 2.97828C11.5248 3.48141 11.1913 4.53852 11.4472 5.15758C11.713 5.79961 12.6875 6.31641 12.6875 7Z" fill="url(#paint0_linear_17025_273)" fill-opacity="0.6" />
+																<path d="M12.3517 5.62297C12.1455 5.4075 11.9323 5.18547 11.8519 4.99023C11.7775 4.81141 11.7731 4.515 11.7688 4.22789C11.7605 3.69414 11.7518 3.0893 11.3313 2.66875C10.9107 2.2482 10.3059 2.23945 9.77211 2.23125C9.485 2.22687 9.18859 2.2225 9.00977 2.14812C8.81508 2.06773 8.5925 1.85445 8.37703 1.64828C7.99969 1.2857 7.57094 0.875 7 0.875C6.42906 0.875 6.00086 1.2857 5.62297 1.64828C5.4075 1.85445 5.18547 2.06773 4.99023 2.14812C4.8125 2.2225 4.515 2.22687 4.22789 2.23125C3.69414 2.23945 3.0893 2.2482 2.66875 2.66875C2.2482 3.0893 2.24219 3.69414 2.23125 4.22789C2.22687 4.515 2.2225 4.81141 2.14812 4.99023C2.06773 5.18492 1.85445 5.4075 1.64828 5.62297C1.2857 6.00031 0.875 6.42906 0.875 7C0.875 7.57094 1.2857 7.99914 1.64828 8.37703C1.85445 8.5925 2.06773 8.81453 2.14812 9.00977C2.2225 9.18859 2.22687 9.485 2.23125 9.77211C2.23945 10.3059 2.2482 10.9107 2.66875 11.3313C3.0893 11.7518 3.69414 11.7605 4.22789 11.7688C4.515 11.7731 4.81141 11.7775 4.99023 11.8519C5.18492 11.9323 5.4075 12.1455 5.62297 12.3517C6.00031 12.7143 6.42906 13.125 7 13.125C7.57094 13.125 7.99914 12.7143 8.37703 12.3517C8.5925 12.1455 8.81453 11.9323 9.00977 11.8519C9.18859 11.7775 9.485 11.7731 9.77211 11.7688C10.3059 11.7605 10.9107 11.7518 11.3313 11.3313C11.7518 10.9107 11.7605 10.3059 11.7688 9.77211C11.7731 9.485 11.7775 9.18859 11.8519 9.00977C11.9323 8.81508 12.1455 8.5925 12.3517 8.37703C12.7143 7.99969 13.125 7.57094 13.125 7C13.125 6.42906 12.7143 6.00086 12.3517 5.62297ZM11.7201 7.77164C11.4581 8.04508 11.1869 8.32781 11.043 8.67508C10.9052 9.00867 10.8992 9.38984 10.8938 9.75898C10.8883 10.1418 10.8823 10.5427 10.7122 10.7122C10.5421 10.8817 10.144 10.8883 9.75898 10.8938C9.38984 10.8992 9.00867 10.9052 8.67508 11.043C8.32781 11.1869 8.04508 11.4581 7.77164 11.7201C7.4982 11.982 7.21875 12.25 7 12.25C6.78125 12.25 6.49961 11.9809 6.22836 11.7201C5.95711 11.4592 5.67219 11.1869 5.32492 11.043C4.99133 10.9052 4.61016 10.8992 4.24102 10.8938C3.8582 10.8883 3.45734 10.8823 3.28781 10.7122C3.11828 10.5421 3.11172 10.144 3.10625 9.75898C3.10078 9.38984 3.09477 9.00867 2.95695 8.67508C2.81313 8.32781 2.54187 8.04508 2.27992 7.77164C2.01797 7.4982 1.75 7.21875 1.75 7C1.75 6.78125 2.01906 6.49961 2.27992 6.22836C2.54078 5.95711 2.81313 5.67219 2.95695 5.32492C3.09477 4.99133 3.10078 4.61016 3.10625 4.24102C3.11172 3.8582 3.11773 3.45734 3.28781 3.28781C3.45789 3.11828 3.85602 3.11172 4.24102 3.10625C4.61016 3.10078 4.99133 3.09477 5.32492 2.95695C5.67219 2.81313 5.95492 2.54187 6.22836 2.27992C6.5018 2.01797 6.78125 1.75 7 1.75C7.21875 1.75 7.50039 2.01906 7.77164 2.27992C8.04289 2.54078 8.32781 2.81313 8.67508 2.95695C9.00867 3.09477 9.38984 3.10078 9.75898 3.10625C10.1418 3.11172 10.5427 3.11773 10.7122 3.28781C10.8817 3.45789 10.8883 3.85602 10.8938 4.24102C10.8992 4.61016 10.9052 4.99133 11.043 5.32492C11.1869 5.67219 11.4581 5.95492 11.7201 6.22836C11.982 6.5018 12.25 6.78125 12.25 7C12.25 7.21875 11.9809 7.50039 11.7201 7.77164ZM9.49703 5.37797C9.53771 5.4186 9.56998 5.46685 9.592 5.51996C9.61401 5.57308 9.62534 5.63001 9.62534 5.6875C9.62534 5.74499 9.61401 5.80192 9.592 5.85504C9.56998 5.90815 9.53771 5.9564 9.49703 5.99703L6.43453 9.05953C6.3939 9.10021 6.34565 9.13248 6.29254 9.1545C6.23942 9.17651 6.18249 9.18784 6.125 9.18784C6.06751 9.18784 6.01058 9.17651 5.95746 9.1545C5.90435 9.13248 5.8561 9.10021 5.81547 9.05953L4.50297 7.74703C4.42088 7.66494 4.37476 7.5536 4.37476 7.4375C4.37476 7.3214 4.42088 7.21006 4.50297 7.12797C4.58506 7.04588 4.6964 6.99976 4.8125 6.99976C4.9286 6.99976 5.03994 7.04588 5.12203 7.12797L6.125 8.13148L8.87797 5.37797C8.9186 5.33729 8.96685 5.30502 9.01996 5.28301C9.07308 5.26099 9.13001 5.24966 9.1875 5.24966C9.24499 5.24966 9.30192 5.26099 9.35504 5.28301C9.40815 5.30502 9.4564 5.33729 9.49703 5.37797Z" fill="url(#paint1_linear_17025_273)" fill-opacity="0.6" />
+																<defs>
+																	<linearGradient id="paint0_linear_17025_273" x1="7" y1="1.3125" x2="7" y2="12.6875" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																	<linearGradient id="paint1_linear_17025_273" x1="7" y1="0.875" x2="7" y2="13.125" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																</defs>
+															</svg>
+
+														</span>
+														<span class="product-details__benefit-text">
+															Pause Or Cancel Anytime After 3 Months Minimum
+														</span>
+													</li>
+
+													<li class="product-details__benefit-item">
+														<span class="product-details__benefit-icon">
+															<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+																<path opacity="0.2" d="M12.6875 7C12.6875 7.68414 11.713 8.20039 11.4472 8.84242C11.1913 9.46148 11.5248 10.5186 11.0217 11.0217C10.5186 11.5248 9.46148 11.1913 8.84242 11.4472C8.20312 11.713 7.68359 12.6875 7 12.6875C6.31641 12.6875 5.79688 11.713 5.15758 11.4472C4.53852 11.1913 3.48141 11.5248 2.97828 11.0217C2.47516 10.5186 2.80875 9.46148 2.55281 8.84242C2.28703 8.20312 1.3125 7.68359 1.3125 7C1.3125 6.31641 2.28703 5.79688 2.55281 5.15758C2.80875 4.53906 2.47516 3.48141 2.97828 2.97828C3.48141 2.47516 4.53906 2.80875 5.15758 2.55281C5.79961 2.28703 6.31641 1.3125 7 1.3125C7.68359 1.3125 8.20312 2.28703 8.84242 2.55281C9.46148 2.80875 10.5186 2.47516 11.0217 2.97828C11.5248 3.48141 11.1913 4.53852 11.4472 5.15758C11.713 5.79961 12.6875 6.31641 12.6875 7Z" fill="url(#paint0_linear_17025_273)" fill-opacity="0.6" />
+																<path d="M12.3517 5.62297C12.1455 5.4075 11.9323 5.18547 11.8519 4.99023C11.7775 4.81141 11.7731 4.515 11.7688 4.22789C11.7605 3.69414 11.7518 3.0893 11.3313 2.66875C10.9107 2.2482 10.3059 2.23945 9.77211 2.23125C9.485 2.22687 9.18859 2.2225 9.00977 2.14812C8.81508 2.06773 8.5925 1.85445 8.37703 1.64828C7.99969 1.2857 7.57094 0.875 7 0.875C6.42906 0.875 6.00086 1.2857 5.62297 1.64828C5.4075 1.85445 5.18547 2.06773 4.99023 2.14812C4.8125 2.2225 4.515 2.22687 4.22789 2.23125C3.69414 2.23945 3.0893 2.2482 2.66875 2.66875C2.2482 3.0893 2.24219 3.69414 2.23125 4.22789C2.22687 4.515 2.2225 4.81141 2.14812 4.99023C2.06773 5.18492 1.85445 5.4075 1.64828 5.62297C1.2857 6.00031 0.875 6.42906 0.875 7C0.875 7.57094 1.2857 7.99914 1.64828 8.37703C1.85445 8.5925 2.06773 8.81453 2.14812 9.00977C2.2225 9.18859 2.22687 9.485 2.23125 9.77211C2.23945 10.3059 2.2482 10.9107 2.66875 11.3313C3.0893 11.7518 3.69414 11.7605 4.22789 11.7688C4.515 11.7731 4.81141 11.7775 4.99023 11.8519C5.18492 11.9323 5.4075 12.1455 5.62297 12.3517C6.00031 12.7143 6.42906 13.125 7 13.125C7.57094 13.125 7.99914 12.7143 8.37703 12.3517C8.5925 12.1455 8.81453 11.9323 9.00977 11.8519C9.18859 11.7775 9.485 11.7731 9.77211 11.7688C10.3059 11.7605 10.9107 11.7518 11.3313 11.3313C11.7518 10.9107 11.7605 10.3059 11.7688 9.77211C11.7731 9.485 11.7775 9.18859 11.8519 9.00977C11.9323 8.81508 12.1455 8.5925 12.3517 8.37703C12.7143 7.99969 13.125 7.57094 13.125 7C13.125 6.42906 12.7143 6.00086 12.3517 5.62297ZM11.7201 7.77164C11.4581 8.04508 11.1869 8.32781 11.043 8.67508C10.9052 9.00867 10.8992 9.38984 10.8938 9.75898C10.8883 10.1418 10.8823 10.5427 10.7122 10.7122C10.5421 10.8817 10.144 10.8883 9.75898 10.8938C9.38984 10.8992 9.00867 10.9052 8.67508 11.043C8.32781 11.1869 8.04508 11.4581 7.77164 11.7201C7.4982 11.982 7.21875 12.25 7 12.25C6.78125 12.25 6.49961 11.9809 6.22836 11.7201C5.95711 11.4592 5.67219 11.1869 5.32492 11.043C4.99133 10.9052 4.61016 10.8992 4.24102 10.8938C3.8582 10.8883 3.45734 10.8823 3.28781 10.7122C3.11828 10.5421 3.11172 10.144 3.10625 9.75898C3.10078 9.38984 3.09477 9.00867 2.95695 8.67508C2.81313 8.32781 2.54187 8.04508 2.27992 7.77164C2.01797 7.4982 1.75 7.21875 1.75 7C1.75 6.78125 2.01906 6.49961 2.27992 6.22836C2.54078 5.95711 2.81313 5.67219 2.95695 5.32492C3.09477 4.99133 3.10078 4.61016 3.10625 4.24102C3.11172 3.8582 3.11773 3.45734 3.28781 3.28781C3.45789 3.11828 3.85602 3.11172 4.24102 3.10625C4.61016 3.10078 4.99133 3.09477 5.32492 2.95695C5.67219 2.81313 5.95492 2.54187 6.22836 2.27992C6.5018 2.01797 6.78125 1.75 7 1.75C7.21875 1.75 7.50039 2.01906 7.77164 2.27992C8.04289 2.54078 8.32781 2.81313 8.67508 2.95695C9.00867 3.09477 9.38984 3.10078 9.75898 3.10625C10.1418 3.11172 10.5427 3.11773 10.7122 3.28781C10.8817 3.45789 10.8883 3.85602 10.8938 4.24102C10.8992 4.61016 10.9052 4.99133 11.043 5.32492C11.1869 5.67219 11.4581 5.95492 11.7201 6.22836C11.982 6.5018 12.25 6.78125 12.25 7C12.25 7.21875 11.9809 7.50039 11.7201 7.77164ZM9.49703 5.37797C9.53771 5.4186 9.56998 5.46685 9.592 5.51996C9.61401 5.57308 9.62534 5.63001 9.62534 5.6875C9.62534 5.74499 9.61401 5.80192 9.592 5.85504C9.56998 5.90815 9.53771 5.9564 9.49703 5.99703L6.43453 9.05953C6.3939 9.10021 6.34565 9.13248 6.29254 9.1545C6.23942 9.17651 6.18249 9.18784 6.125 9.18784C6.06751 9.18784 6.01058 9.17651 5.95746 9.1545C5.90435 9.13248 5.8561 9.10021 5.81547 9.05953L4.50297 7.74703C4.42088 7.66494 4.37476 7.5536 4.37476 7.4375C4.37476 7.3214 4.42088 7.21006 4.50297 7.12797C4.58506 7.04588 4.6964 6.99976 4.8125 6.99976C4.9286 6.99976 5.03994 7.04588 5.12203 7.12797L6.125 8.13148L8.87797 5.37797C8.9186 5.33729 8.96685 5.30502 9.01996 5.28301C9.07308 5.26099 9.13001 5.24966 9.1875 5.24966C9.24499 5.24966 9.30192 5.26099 9.35504 5.28301C9.40815 5.30502 9.4564 5.33729 9.49703 5.37797Z" fill="url(#paint1_linear_17025_273)" fill-opacity="0.6" />
+																<defs>
+																	<linearGradient id="paint0_linear_17025_273" x1="7" y1="1.3125" x2="7" y2="12.6875" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																	<linearGradient id="paint1_linear_17025_273" x1="7" y1="0.875" x2="7" y2="13.125" gradientUnits="userSpaceOnUse">
+																		<stop stop-color="#032E15" />
+																		<stop offset="1" stop-color="#016630" />
+																	</linearGradient>
+																</defs>
+															</svg>
+														</span>
+														<span class="product-details__benefit-text">
+															28 Day Money Back Guarantee*
+														</span>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+						</div>
+
+						<!-- Add to cart button -->
+						<a href="#" target="_blank" class="button__action--primary add-to-cart-button" id="addToCart">
+							Add to Cart
+						</a>
+					</div>
+
+				</div>
+		</section>
+		<!-- Product Details Section End -->
+
+		<!-- Collection Section Start -->
+		<section class="collection">
+			<div class="collection__container">
+
+				<!-- LEFT -->
+				<div class="collection__content">
+					<h2 class="collection__title">Our Collection</h2>
+
+					<div class="collection__accordion">
+
+						<details class="accordion accordion--active" open>
+							<summary class="accordion__summary">
+								<span class="accordion__title">Signature Scents</span>
+								<span class="accordion__icon"></span>
+							</summary>
+							<div class="accordion__content">
+								<p class="accordion__text">
+									Discover our curated line of signature perfumes, designed to
+									become your daily companion.
+								</p>
+							</div>
+						</details>
+
+						<details class="accordion">
+							<summary class="accordion__summary">
+								<span class="accordion__title">Signature Scents</span>
+								<span class="accordion__icon"></span>
+							</summary>
+							<div class="accordion__content">
+								<p class="accordion__text">
+									Elegant floral and woody blends crafted for every occasion.
+								</p>
+							</div>
+						</details>
+
+						<details class="accordion">
+							<summary class="accordion__summary">
+								<span class="accordion__title">Signature Scents</span>
+								<span class="accordion__icon"></span>
+							</summary>
+							<div class="accordion__content">
+								<p class="accordion__text">
+									Long-lasting fragrances with premium ingredients.
+								</p>
+							</div>
+						</details>
+
+						<details class="accordion">
+							<summary class="accordion__summary">
+								<span class="accordion__title">Signature Scents</span>
+								<span class="accordion__icon"></span>
+							</summary>
+							<div class="accordion__content">
+								<p class="accordion__text">
+									Designed to complement your personal style.
+								</p>
+							</div>
+						</details>
+
+					</div>
+				</div>
+
+				<!-- RIGHT -->
+				<div class="collection__image-wrapper">
+					<img src="./assets/images/collection.webp" loading="lazy" alt="Perfume Collection" class="collection__image" />
+				</div>
+
+			</div>
+		</section>
+		<!-- Collection Section End -->
+
+		<!-- Stats Section Start -->
+		<section class="stats">
+			<div class="stats__container">
+				<div class="stats__item">
+					<div class="stats__value">84%</div>
+					<p class="stats__text">
+						Lorem ipsum dolor sit amet, consectetur adipiscing elit
+					</p>
+				</div>
+
+				<div class="stats__item">
+					<div class="stats__value">78%</div>
+					<p class="stats__text">
+						Lorem ipsum dolor sit amet, consectetur adipiscing elit
+					</p>
+				</div>
+
+				<div class="stats__item">
+					<div class="stats__value">89%</div>
+					<p class="stats__text">
+						Lorem ipsum dolor sit amet, consectetur adipiscing elit
+					</p>
+				</div>
+
+				<div class="stats__item">
+					<div class="stats__value">90%</div>
+					<p class="stats__text">
+						Lorem ipsum dolor sit amet, consectetur adipiscing elit
+					</p>
+				</div>
+			</div>
+		</section>
+		<!-- Stats Section End -->
+
+		<!-- Comparison Section Start -->
+		<section class="comparison">
+			<div class="comparison__header">
+				<span class="comparison__divider">---</span>
+				<h2 class="comparison__title">Why GTG is the #1 Choice</h2>
+			</div>
+
+			<div class="comparison__table-wrapper">
+				<table class="comparison__table">
+					<thead>
+						<tr>
+							<th class="comparison__th comparison__label">Qualities</th>
+
+							<th class="comparison__th comparison__th--highlight">
+								<img src="./assets/images/gallery-image-1.webp" loading="lazy" alt="GTG" class="comparison__product-img" />
+								<span class="comparison__product-name">GTG</span>
+							</th>
+
+							<th class="comparison__th">
+								<img src="./assets/images/gallery-image-2.webp" loading="lazy" alt="Arose" class="comparison__product-img" />
+								<span class="comparison__product-name">Arose</span>
+							</th>
+
+							<th class="comparison__th">
+								<img src="./assets/images/gallery-image-3.webp" loading="lazy" alt="Bella" class="comparison__product-img" />
+								<span class="comparison__product-name">Bella</span>
+							</th>
+
+							<th class="comparison__th">
+								<img src="./assets/images/gallery-image-4.webp" loading="lazy" alt="Daisies" class="comparison__product-img" />
+								<span class="comparison__product-name">Daisies</span>
+							</th>
+						</tr>
+					</thead>
+
+					<tbody>
+						<tr>
+							<td class="comparison__label">Potency Concentration</td>
+							<td class="comparison__cell comparison__cell--highlight">10x</td>
+							<td class="comparison__cell">1x</td>
+							<td class="comparison__cell">1x</td>
+							<td class="comparison__cell">10x</td>
+						</tr>
+
+						<tr>
+							<td class="comparison__label">Longevity</td>
+							<td class="comparison__cell comparison__cell--highlight">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--yes" xmlns="http://www.w3.org/2000/svg">
+									<rect width="27.8025" height="27.8025" rx="13.9013" fill="#032E15" />
+									<path d="M7.1875 13.901L11.6641 18.3777L20.618 9.42383" stroke="#F0EEE6" stroke-width="1.01717" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--yes" xmlns="http://www.w3.org/2000/svg">
+									<rect width="27.8025" height="27.8025" rx="13.9013" fill="#032E15" />
+									<path d="M7.1875 13.901L11.6641 18.3777L20.618 9.42383" stroke="#F0EEE6" stroke-width="1.01717" />
+								</svg>
+							</td>
+						</tr>
+
+						<tr>
+							<td class="comparison__label">Sillage</td>
+							<td class="comparison__cell comparison__cell--highlight">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--yes" xmlns="http://www.w3.org/2000/svg">
+									<rect width="27.8025" height="27.8025" rx="13.9013" fill="#032E15" />
+									<path d="M7.1875 13.901L11.6641 18.3777L20.618 9.42383" stroke="#F0EEE6" stroke-width="1.01717" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+						</tr>
+
+						<tr>
+							<td class="comparison__label">Bottle Design Score</td>
+							<td class="comparison__cell comparison__cell--highlight">9</td>
+							<td class="comparison__cell">5</td>
+							<td class="comparison__cell">6</td>
+							<td class="comparison__cell">2</td>
+						</tr>
+
+						<tr>
+							<td class="comparison__label">Blend and Harmony</td>
+							<td class="comparison__cell comparison__cell--highlight">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--yes" xmlns="http://www.w3.org/2000/svg">
+									<rect width="27.8025" height="27.8025" rx="13.9013" fill="#032E15" />
+									<path d="M7.1875 13.901L11.6641 18.3777L20.618 9.42383" stroke="#F0EEE6" stroke-width="1.01717" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+						</tr>
+
+						<tr>
+							<td class="comparison__label">Skin Compatibility</td>
+							<td class="comparison__cell comparison__cell--highlight">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--yes" xmlns="http://www.w3.org/2000/svg">
+									<rect width="27.8025" height="27.8025" rx="13.9013" fill="#032E15" />
+									<path d="M7.1875 13.901L11.6641 18.3777L20.618 9.42383" stroke="#F0EEE6" stroke-width="1.01717" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+						</tr>
+
+						<tr>
+							<td class="comparison__label">Scent Profile</td>
+							<td class="comparison__cell comparison__cell--highlight">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--yes" xmlns="http://www.w3.org/2000/svg">
+									<rect width="27.8025" height="27.8025" rx="13.9013" fill="#032E15" />
+									<path d="M7.1875 13.901L11.6641 18.3777L20.618 9.42383" stroke="#F0EEE6" stroke-width="1.01717" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--yes" xmlns="http://www.w3.org/2000/svg">
+									<rect width="27.8025" height="27.8025" rx="13.9013" fill="#032E15" />
+									<path d="M7.1875 13.901L11.6641 18.3777L20.618 9.42383" stroke="#F0EEE6" stroke-width="1.01717" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+						</tr>
+
+						<tr>
+							<td class="comparison__label">Price vs. Quality</td>
+							<td class="comparison__cell comparison__cell--highlight">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--yes" xmlns="http://www.w3.org/2000/svg">
+									<rect width="27.8025" height="27.8025" rx="13.9013" fill="#032E15" />
+									<path d="M7.1875 13.901L11.6641 18.3777L20.618 9.42383" stroke="#F0EEE6" stroke-width="1.01717" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--yes" xmlns="http://www.w3.org/2000/svg">
+									<rect width="27.8025" height="27.8025" rx="13.9013" fill="#032E15" />
+									<path d="M7.1875 13.901L11.6641 18.3777L20.618 9.42383" stroke="#F0EEE6" stroke-width="1.01717" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--no" xmlns="http://www.w3.org/2000/svg">
+									<rect x="0.508583" y="0.508583" width="26.7854" height="26.7854" rx="13.3927" stroke="#322D2D" stroke-width="1.01717" />
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M13.1871 13.9006L9.41965 10.1331L10.1347 9.41799L13.9022 13.1855L17.6695 9.41817L18.3846 10.1333L14.6173 13.9006L18.3844 17.6677L17.6694 18.3828L13.9022 14.6157L10.1349 18.383L9.41983 17.6679L13.1871 13.9006Z" fill="#322D2D" />
+								</svg>
+							</td>
+							<td class="comparison__cell">
+								<svg width="28" height="28" viewBox="0 0 28 28" fill="none" class="icon--yes" xmlns="http://www.w3.org/2000/svg">
+									<rect width="27.8025" height="27.8025" rx="13.9013" fill="#032E15" />
+									<path d="M7.1875 13.901L11.6641 18.3777L20.618 9.42383" stroke="#F0EEE6" stroke-width="1.01717" />
+								</svg>
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<button class="comparison__cta button__action--primary">Try It Risk-Free</button>
+		</section>
+		<!-- Comparison Section End -->
+	</main>
+
+	<footer class="footer">
+		<div class="footer__container">
+			<h2 class="footer__logo">GTG</h2>
+
+			<div class="footer__content">
+				<div class="footer__brand">
+
+					<div class="footer__nav">
+						<ul class="footer__nav-list">
+							<li class="footer__nav-item"><a class="footer__nav-link" href="#">Home</a></li>
+							<li class="footer__nav-item"><a class="footer__nav-link" href="#">Shop</a></li>
+							<li class="footer__nav-item"><a class="footer__nav-link" href="#">Fragrances</a></li>
+						</ul>
+
+						<ul class="footer__nav-list">
+							<li class="footer__nav-item"><a class="footer__nav-link" href="#">About Us</a></li>
+							<li class="footer__nav-item"><a class="footer__nav-link" href="#">Blog</a></li>
+							<li class="footer__nav-item"><a class="footer__nav-link" href="#">Contact</a></li>
+						</ul>
+
+						<ul class="footer__social footer__nav-list">
+							<li class="footer__nav-item">
+								<a href="#" class="footer__social-link footer__nav-link">
+									<svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M22.2492 12.4422C22.2492 6.82294 17.7216 2.26758 12.1363 2.26758C6.55113 2.26758 2.02344 6.82294 2.02344 12.4422C2.02344 17.5206 5.72156 21.73 10.5562 22.4933V15.3834H7.98846V12.4422H10.5562V10.2006C10.5562 7.65062 12.066 6.24206 14.3759 6.24206C15.4825 6.24206 16.6397 6.44079 16.6397 6.44079V8.94472H15.3646C14.1083 8.94472 13.7165 9.72908 13.7165 10.5337V12.4422H16.5212L16.0729 15.3834H13.7165V22.4933C18.5511 21.73 22.2492 17.5208 22.2492 12.4422Z" fill="white" />
+									</svg>
+									Facebook
+								</a>
+							</li>
+							<li class="footer__nav-item">
+								<a href="#" class="footer__social-link footer__nav-link">
+									<svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M16.1819 3.2793H8.0916C5.29901 3.2793 3.03516 5.54315 3.03516 8.33574V16.426C3.03516 19.2186 5.29901 21.4825 8.0916 21.4825H16.1819C18.9745 21.4825 21.2383 19.2186 21.2383 16.426V8.33574C21.2383 5.54315 18.9745 3.2793 16.1819 3.2793ZM19.4686 16.426C19.463 18.2389 17.9947 19.7072 16.1819 19.7127H8.0916C6.27871 19.7072 4.81046 18.2389 4.80491 16.426V8.33574C4.81046 6.52285 6.27871 5.0546 8.0916 5.04905H16.1819C17.9947 5.0546 19.463 6.52285 19.4686 8.33574V16.426ZM16.9404 8.58856C17.4989 8.58856 17.9517 8.13579 17.9517 7.57727C17.9517 7.01876 17.4989 6.56598 16.9404 6.56598C16.3818 6.56598 15.9291 7.01876 15.9291 7.57727C15.9291 8.13579 16.3818 8.58856 16.9404 8.58856ZM12.1367 7.83009C9.62341 7.83009 7.58595 9.86756 7.58595 12.3809C7.58595 14.8942 9.62341 16.9317 12.1367 16.9317C14.6501 16.9317 16.6875 14.8942 16.6875 12.3809C16.6903 11.1731 16.2116 10.014 15.3576 9.16002C14.5036 8.30599 13.3445 7.8274 12.1367 7.83009ZM9.35571 12.3809C9.35571 13.9168 10.6008 15.1619 12.1367 15.1619C13.6727 15.1619 14.9178 13.9168 14.9178 12.3809C14.9178 10.8449 13.6727 9.59985 12.1367 9.59985C10.6008 9.59985 9.35571 10.8449 9.35571 12.3809Z" fill="white" />
+									</svg>
+									Instagram
+								</a>
+							</li>
+							<li class="footer__nav-item">
+								<a href="#" class="footer__social-link footer__nav-link">
+									<svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M17.3713 4.29102H20.1625L14.0644 11.1449L21.2383 20.4716H15.6212L11.2216 14.8151L6.18757 20.4716H3.39461L9.91714 13.1406L3.03516 4.29102H8.7949L12.7717 9.46135L17.3713 4.29102ZM16.3915 18.8287H17.9383L7.95448 5.84767H6.29474L16.3915 18.8287Z" fill="white" />
+									</svg>
+									X
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+
+
+
+				<div class="footer__newsletter">
+					<p class="footer__newsletter-text">
+						Join our newsletter to stay up to date on features and releases.
+					</p>
+
+					<form class="footer__newsletter-form">
+						<input type="email" class="footer__newsletter-input" placeholder="Enter your email" required />
+						<button type="submit" class="footer__newsletter-button">Subscribe</button>
+					</form>
+
+					<p class="footer__newsletter-note">
+						By subscribing you agree to with our
+						<a href="#" class="footer__privacy-link">Privacy Policy</a>
+						and provide consent to receive updates from our company.
+					</p>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+	<script src="./js/script.js" defer></script>
+
+	<script>
+		var swiper = new Swiper(".image-gallery-thumb", {
+			spaceBetween: 10,
+			slidesPerView: 4,
+			freeMode: true,
+			watchSlidesProgress: true,
+		});
+		var swiper2 = new Swiper(".image-gallery", {
+			spaceBetween: 10,
+			navigation: {
+				nextEl: ".button-next",
+				prevEl: ".button-prev",
+			},
+			pagination: {
+				el: ".gallery-pagination",
+			},
+			thumbs: {
+				swiper: swiper,
+			},
+		});
+	</script>
+</body>
+
+</html>
